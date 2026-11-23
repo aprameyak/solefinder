@@ -43,6 +43,41 @@ function buildOffer(listing, retailer, sizes) {
   }
 }
 
+const MIN_SAMPLES = 3
+const baselines = new WeakMap()
+
+function median(values) {
+  const sorted = [...values].sort((a, b) => a - b)
+  const mid = Math.floor(sorted.length / 2)
+  return sorted.length % 2 ? sorted[mid] : Math.round((sorted[mid - 1] + sorted[mid]) / 2)
+}
+
+function marketPrices(catalog) {
+  if (baselines.has(catalog)) return baselines.get(catalog)
+  const groups = new Map()
+  for (const listing of catalog.listings) {
+    const key = `${listing.model}|${listing.condition}`
+    if (!groups.has(key)) groups.set(key, [])
+    groups.get(key).push(median(Object.values(listing.sizes)))
+  }
+  const out = new Map()
+  for (const [key, prices] of groups) {
+    if (prices.length >= MIN_SAMPLES) out.set(key, median(prices))
+  }
+  baselines.set(catalog, out)
+  return out
+}
+
+export function rateDeal(price, market) {
+  if (!market) return null
+  const pct = Math.round(((price - market) / market) * 100)
+  let label = 'high'
+  if (pct <= -15) label = 'great'
+  else if (pct <= -5) label = 'good'
+  else if (pct < 5) label = 'fair'
+  return { label, pct, market }
+}
+
 function discount(retail, price) {
   const pct = Math.round(((retail - price) / retail) * 100)
   return pct > 0 ? pct : 0
@@ -56,6 +91,7 @@ const sorters = {
 
 export function search(catalog, filters) {
   const groups = new Map()
+  const market = marketPrices(catalog)
 
   for (const listing of catalog.listings) {
     if (filters.condition !== 'any' && listing.condition !== filters.condition) continue
@@ -69,6 +105,7 @@ export function search(catalog, filters) {
 
     const retailer = catalog.retailerById.get(listing.retailer)
     const offer = buildOffer(listing, retailer, sizes)
+    offer.deal = rateDeal(offer.price, market.get(`${model.id}|${listing.condition}`))
     if (!groups.has(model.id)) groups.set(model.id, { model, offers: [] })
     groups.get(model.id).offers.push(offer)
   }

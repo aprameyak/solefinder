@@ -82,11 +82,21 @@ function sizeList(sizes) {
   return wrap
 }
 
+function dealText(deal) {
+  const names = { great: 'Great price', good: 'Good price', fair: 'Fair price', high: 'High price' }
+  const size = Math.abs(deal.pct)
+  if (deal.label === 'fair') return names.fair
+  return `${names[deal.label]} · ${size}% ${deal.pct < 0 ? 'below' : 'above'} market`
+}
+
 function offerRow(offer, isBest) {
   const cond = el('span', { class: `tag ${offer.condition}`, text: offer.condition })
   const kind = el('div', {}, cond, offer.grade ? el('span', { class: 'sizes', text: offer.grade }) : null)
 
-  const retailer = el('td', {}, el('div', { text: offer.retailer.name }), kind)
+  const deal = offer.deal
+    ? el('span', { class: `deal ${offer.deal.label}`, text: dealText(offer.deal) })
+    : null
+  const retailer = el('td', {}, el('div', { text: offer.retailer.name }), kind, deal)
   const sizes = el('td', {}, sizeList(offer.sizes))
   const ship = el('td', { class: 'num', text: offer.shipping ? dollars(offer.shipping) : 'Free' })
   const total = el('td', { class: 'num' }, el('strong', { text: dollars(offer.total) }))

@@ -136,6 +136,11 @@ tr.top-offer td { background: var(--accent-soft); }
 .tag { display: inline-block; font-size: 12px; padding: 1px 7px; border-radius: 6px; border: 1px solid var(--line); margin-right: 4px; }
 .tag.used { background: var(--warn-soft); color: var(--warn); border-color: transparent; }
 .tag.new { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+.deal { display: inline-block; margin-top: 4px; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px; }
+.deal.great { background: var(--accent); color: var(--accent-ink); }
+.deal.good { background: var(--accent-soft); color: var(--accent); }
+.deal.fair { background: var(--bg); color: var(--muted); border: 1px solid var(--line); }
+.deal.high { background: var(--warn-soft); color: var(--warn); }
 .sizes { color: var(--muted); font-size: 13px; }
 .sizes b { color: var(--ink); font-weight: 600; }
 

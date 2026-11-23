@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { buildCatalog, loadCatalog } from '../src/catalog.js'
 import { parseFilters, ParamError } from '../src/params.js'
-import { search, facets } from '../src/search.js'
+import { search, facets, rateDeal } from '../src/search.js'
 
 const models = [
   { id: 'am90', brand: 'Nike', name: 'Air Max 90', category: 'lifestyle', retail: 10000 },
@@ -179,4 +179,34 @@ test('search over the seed catalog stays quick', () => {
   const res = search(real, filters)
   assert.ok(performance.now() - start < 100)
   assert.ok(res.total > 0)
+})
+
+test('deal rating compares an offer to the market median', () => {
+  assert.equal(rateDeal(8000, 10000).label, 'great')
+  assert.equal(rateDeal(9000, 10000).label, 'good')
+  assert.equal(rateDeal(10200, 10000).label, 'fair')
+  assert.equal(rateDeal(11000, 10000).label, 'high')
+  assert.equal(rateDeal(8000, 10000).pct, -20)
+  assert.equal(rateDeal(8000, undefined), null)
+})
+
+test('offers get a deal rating only when there is enough market data', () => {
+  const rows = [
+    ['a', 'new', { 10: 10000 }], ['b', 'new', { 10: 12000 }], ['c', 'new', { 10: 8000 }],
+    ['a', 'used', { 10: 5000 }]
+  ].map(([retailer, condition, sizes], i) => ({
+    id: `d${i}`, model: 'am90', retailer, condition, ...(condition === 'used' ? { grade: 'good' } : {}),
+    url: 'https://example.com/d', sizes
+  }))
+  const cat = buildCatalog({
+    models,
+    retailers: [{ ...retailers[0], conditions: ['new', 'used'] }, retailers[1], { ...retailers[1], id: 'c', name: 'Gamma' }],
+    listings: rows
+  })
+  const res = search(cat, parseFilters(new URLSearchParams('model=am90')))
+  const byId = Object.fromEntries(res.results[0].offers.map((o) => [o.id, o.deal]))
+  assert.equal(byId.d2.label, 'great')
+  assert.equal(byId.d1.label, 'high')
+  assert.equal(byId.d0.label, 'fair')
+  assert.equal(byId.d3, null)
 })
