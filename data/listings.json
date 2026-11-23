@@ -1,0 +1,2547 @@
+[
+  {
+    "id": "l0001",
+    "model": "nike-air-max-90",
+    "retailer": "stride-market",
+    "condition": "new",
+    "url": "https://example.com/stride-market/nike-air-max-90",
+    "sizes": {
+      "6": 14299,
+      "8": 14999,
+      "9": 14699,
+      "10": 14499,
+      "11": 14899,
+      "14": 14599,
+      "6.5": 14299,
+      "7.5": 14499,
+      "8.5": 14799,
+      "9.5": 14999,
+      "10.5": 14899
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0002",
+    "model": "nike-air-max-90",
+    "retailer": "second-sole",
+    "condition": "used",
+    "grade": "worn",
+    "url": "https://example.com/second-sole/nike-air-max-90",
+    "sizes": {
+      "6": 3399,
+      "7": 3399,
+      "8": 3499,
+      "9": 3399,
+      "10": 3399,
+      "11": 3499,
+      "14": 3399,
+      "7.5": 3499,
+      "8.5": 3499,
+      "11.5": 3599,
+      "12.5": 3399,
+      "13.5": 3199
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0003",
+    "model": "nike-air-max-90",
+    "retailer": "kicks-outlet",
+    "condition": "new",
+    "url": "https://example.com/kicks-outlet/nike-air-max-90",
+    "sizes": {
+      "8": 9699,
+      "9": 9699,
+      "12": 9399,
+      "14": 9399,
+      "11.5": 9699,
+      "12.5": 9799,
+      "13.5": 8899
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0004",
+    "model": "nike-air-max-90",
+    "retailer": "court-and-street",
+    "condition": "new",
+    "url": "https://example.com/court-and-street/nike-air-max-90",
+    "sizes": {
+      "6": 10799,
+      "8": 11199,
+      "9": 11299,
+      "10": 11199,
+      "11": 11199,
+      "13": 10599,
+      "14": 11199,
+      "6.5": 11299,
+      "8.5": 11199,
+      "9.5": 11199,
+      "13.5": 10999
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0005",
+    "model": "nike-air-force-1-low",
+    "retailer": "sole-depot",
+    "condition": "new",
+    "url": "https://example.com/sole-depot/nike-air-force-1-low",
+    "sizes": {
+      "6": 8599,
+      "9": 8699,
+      "12": 8699,
+      "8.5": 8999,
+      "10.5": 8599,
+      "11.5": 8599
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0006",
+    "model": "nike-air-force-1-low",
+    "retailer": "stride-market",
+    "condition": "new",
+    "url": "https://example.com/stride-market/nike-air-force-1-low",
+    "sizes": {
+      "8": 10999,
+      "9": 10599,
+      "10": 10699,
+      "12": 10599,
+      "14": 10299,
+      "8.5": 10599,
+      "10.5": 10599
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0007",
+    "model": "nike-air-force-1-low",
+    "retailer": "stride-market",
+    "condition": "used",
+    "grade": "like new",
+    "url": "https://example.com/stride-market/nike-air-force-1-low",
+    "sizes": {
+      "6": 7399,
+      "9": 7499,
+      "11": 7499,
+      "12": 7699,
+      "14": 7199,
+      "6.5": 7199,
+      "7.5": 7499,
+      "8.5": 7499,
+      "9.5": 7699,
+      "10.5": 7399,
+      "11.5": 7699,
+      "12.5": 7499,
+      "13.5": 7299
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0008",
+    "model": "nike-air-force-1-low",
+    "retailer": "second-sole",
+    "condition": "used",
+    "grade": "worn",
+    "url": "https://example.com/second-sole/nike-air-force-1-low",
+    "sizes": {
+      "6": 4399,
+      "7": 4499,
+      "8": 4699,
+      "12": 4699,
+      "6.5": 4399,
+      "10.5": 4699,
+      "11.5": 4599,
+      "13.5": 4499
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0009",
+    "model": "nike-air-force-1-low",
+    "retailer": "thrift-treads",
+    "condition": "used",
+    "grade": "good",
+    "url": "https://example.com/thrift-treads/nike-air-force-1-low",
+    "sizes": {
+      "6": 5099,
+      "9": 5399,
+      "11": 5199,
+      "12": 5299,
+      "13": 4999,
+      "6.5": 5099,
+      "8.5": 5299,
+      "9.5": 5299,
+      "10.5": 5199
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0010",
+    "model": "nike-air-force-1-low",
+    "retailer": "pair-exchange",
+    "condition": "new",
+    "url": "https://example.com/pair-exchange/nike-air-force-1-low",
+    "sizes": {
+      "7": 10199,
+      "10": 10599,
+      "12": 10599,
+      "13": 9999,
+      "7.5": 10299,
+      "8.5": 10399,
+      "12.5": 10599
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0011",
+    "model": "nike-air-force-1-low",
+    "retailer": "pair-exchange",
+    "condition": "used",
+    "grade": "worn",
+    "url": "https://example.com/pair-exchange/nike-air-force-1-low",
+    "sizes": {
+      "10": 3099,
+      "12": 3099,
+      "13": 2999,
+      "14": 2999,
+      "8.5": 3099,
+      "9.5": 2999,
+      "10.5": 3099,
+      "11.5": 3099,
+      "13.5": 2999
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0012",
+    "model": "nike-air-force-1-low",
+    "retailer": "runners-lane",
+    "condition": "new",
+    "url": "https://example.com/runners-lane/nike-air-force-1-low",
+    "sizes": {
+      "7": 9799,
+      "8": 10799,
+      "9": 10599,
+      "10": 10599,
+      "11": 10899,
+      "14": 9899,
+      "7.5": 10399,
+      "8.5": 10799,
+      "9.5": 10499,
+      "10.5": 10699,
+      "11.5": 10399,
+      "13.5": 10599
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0013",
+    "model": "nike-pegasus-41",
+    "retailer": "court-and-street",
+    "condition": "new",
+    "url": "https://example.com/court-and-street/nike-pegasus-41",
+    "sizes": {
+      "6": 12599,
+      "7": 13099,
+      "11": 13499,
+      "12": 13299,
+      "13": 12399,
+      "6.5": 12799
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0014",
+    "model": "nike-pegasus-41",
+    "retailer": "thrift-treads",
+    "condition": "used",
+    "grade": "worn",
+    "url": "https://example.com/thrift-treads/nike-pegasus-41",
+    "sizes": {
+      "7": 3699,
+      "9": 3999,
+      "10": 3899,
+      "11": 3899,
+      "12": 3999,
+      "13": 3699,
+      "14": 3699,
+      "6.5": 3699,
+      "7.5": 4099,
+      "9.5": 3899,
+      "10.5": 3899,
+      "13.5": 3699
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0015",
+    "model": "nike-pegasus-41",
+    "retailer": "pair-exchange",
+    "condition": "new",
+    "url": "https://example.com/pair-exchange/nike-pegasus-41",
+    "sizes": {
+      "6": 11699,
+      "7": 11999,
+      "8": 11999,
+      "11": 11899,
+      "12": 12199,
+      "13": 11999,
+      "6.5": 11399,
+      "7.5": 12399,
+      "8.5": 11999,
+      "10.5": 11899,
+      "13.5": 11799
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0016",
+    "model": "nike-pegasus-41",
+    "retailer": "pair-exchange",
+    "condition": "used",
+    "grade": "worn",
+    "url": "https://example.com/pair-exchange/nike-pegasus-41",
+    "sizes": {
+      "6": 4599,
+      "7": 4499,
+      "13": 4499,
+      "7.5": 4599,
+      "8.5": 4599,
+      "12.5": 4599
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0017",
+    "model": "nike-pegasus-41",
+    "retailer": "kicks-outlet",
+    "condition": "new",
+    "url": "https://example.com/kicks-outlet/nike-pegasus-41",
+    "sizes": {
+      "7": 12999,
+      "8": 13399,
+      "9": 13999,
+      "10": 13899,
+      "11": 13899,
+      "12": 13499,
+      "14": 12799,
+      "6.5": 13599,
+      "7.5": 13699,
+      "9.5": 13599,
+      "11.5": 13999,
+      "12.5": 13399,
+      "13.5": 13299
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0018",
+    "model": "nike-pegasus-41",
+    "retailer": "sole-depot",
+    "condition": "new",
+    "url": "https://example.com/sole-depot/nike-pegasus-41",
+    "sizes": {
+      "7": 12099,
+      "10": 13099,
+      "6.5": 12499,
+      "7.5": 13399,
+      "11.5": 12899,
+      "13.5": 12299
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0019",
+    "model": "nike-dunk-low",
+    "retailer": "runners-lane",
+    "condition": "new",
+    "url": "https://example.com/runners-lane/nike-dunk-low",
+    "sizes": {
+      "6": 10099,
+      "9": 10899,
+      "14": 10499,
+      "6.5": 10199,
+      "10.5": 10699
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0020",
+    "model": "nike-dunk-low",
+    "retailer": "court-and-street",
+    "condition": "new",
+    "url": "https://example.com/court-and-street/nike-dunk-low",
+    "sizes": {
+      "6": 11399,
+      "9": 11499,
+      "10": 11299,
+      "11": 11299,
+      "6.5": 10799
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0021",
+    "model": "nike-dunk-low",
+    "retailer": "sole-depot",
+    "condition": "new",
+    "url": "https://example.com/sole-depot/nike-dunk-low",
+    "sizes": {
+      "7": 10199,
+      "12": 10399,
+      "13": 10299,
+      "6.5": 9999,
+      "7.5": 10299,
+      "10.5": 10499,
+      "13.5": 9899
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0022",
+    "model": "nike-dunk-low",
+    "retailer": "pair-exchange",
+    "condition": "new",
+    "url": "https://example.com/pair-exchange/nike-dunk-low",
+    "sizes": {
+      "6": 9399,
+      "9": 9899,
+      "10": 9899,
+      "12": 9999,
+      "13": 9899,
+      "14": 9899,
+      "7.5": 10199,
+      "8.5": 9799,
+      "9.5": 9899,
+      "10.5": 10099,
+      "12.5": 10099
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0023",
+    "model": "nike-dunk-low",
+    "retailer": "kicks-outlet",
+    "condition": "new",
+    "url": "https://example.com/kicks-outlet/nike-dunk-low",
+    "sizes": {
+      "6": 7799,
+      "7": 7599,
+      "11": 7899,
+      "13": 7499,
+      "14": 7499,
+      "6.5": 7599,
+      "7.5": 8099,
+      "8.5": 7899,
+      "9.5": 7899,
+      "10.5": 7899,
+      "12.5": 7799
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0024",
+    "model": "nike-dunk-low",
+    "retailer": "stride-market",
+    "condition": "new",
+    "url": "https://example.com/stride-market/nike-dunk-low",
+    "sizes": {
+      "6": 9699,
+      "8": 10599,
+      "9": 10599,
+      "10": 10599,
+      "11": 10599,
+      "12": 10599,
+      "13": 9999,
+      "14": 10099,
+      "6.5": 9899,
+      "7.5": 10599,
+      "9.5": 10599,
+      "10.5": 10399,
+      "13.5": 10399
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0025",
+    "model": "nike-dunk-low",
+    "retailer": "stride-market",
+    "condition": "used",
+    "grade": "worn",
+    "url": "https://example.com/stride-market/nike-dunk-low",
+    "sizes": {
+      "6": 4499,
+      "8": 4599,
+      "13": 4599,
+      "14": 4399,
+      "6.5": 4599,
+      "7.5": 4699
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0026",
+    "model": "jordan-1-retro-high",
+    "retailer": "thrift-treads",
+    "condition": "used",
+    "grade": "good",
+    "url": "https://example.com/thrift-treads/jordan-1-retro-high",
+    "sizes": {
+      "11": 7599,
+      "12": 7699,
+      "14": 7199,
+      "6.5": 7199,
+      "8.5": 7699,
+      "11.5": 7799,
+      "12.5": 7799
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0027",
+    "model": "jordan-1-retro-high",
+    "retailer": "kicks-outlet",
+    "condition": "new",
+    "url": "https://example.com/kicks-outlet/jordan-1-retro-high",
+    "sizes": {
+      "6": 11699,
+      "7": 11199,
+      "8": 11599,
+      "10": 12099,
+      "11": 11999,
+      "12": 11799,
+      "6.5": 11099,
+      "8.5": 12099,
+      "11.5": 11699
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0028",
+    "model": "jordan-1-retro-high",
+    "retailer": "runners-lane",
+    "condition": "new",
+    "url": "https://example.com/runners-lane/jordan-1-retro-high",
+    "sizes": {
+      "6": 16299,
+      "7": 16799,
+      "10": 17599,
+      "11": 17799,
+      "6.5": 16399,
+      "7.5": 18099,
+      "10.5": 17999,
+      "12.5": 17699,
+      "13.5": 16699
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0029",
+    "model": "jordan-1-retro-high",
+    "retailer": "second-sole",
+    "condition": "used",
+    "grade": "worn",
+    "url": "https://example.com/second-sole/jordan-1-retro-high",
+    "sizes": {
+      "7": 5499,
+      "8": 5699,
+      "9": 5799,
+      "10": 5799,
+      "14": 5599,
+      "6.5": 5399,
+      "8.5": 5899,
+      "9.5": 5899,
+      "10.5": 5699,
+      "11.5": 5899,
+      "12.5": 5799,
+      "13.5": 5499
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0030",
+    "model": "jordan-1-retro-high",
+    "retailer": "court-and-street",
+    "condition": "new",
+    "url": "https://example.com/court-and-street/jordan-1-retro-high",
+    "sizes": {
+      "8": 15699,
+      "9": 15999,
+      "13": 15799,
+      "14": 14799,
+      "12.5": 16199
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0031",
+    "model": "jordan-1-retro-high",
+    "retailer": "sole-depot",
+    "condition": "new",
+    "url": "https://example.com/sole-depot/jordan-1-retro-high",
+    "sizes": {
+      "7": 16599,
+      "8": 18099,
+      "9": 17599,
+      "10": 17699,
+      "11": 17399,
+      "12": 17399,
+      "14": 16199,
+      "6.5": 17499,
+      "7.5": 17599,
+      "9.5": 17499,
+      "10.5": 18099,
+      "12.5": 17299,
+      "13.5": 16799
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0032",
+    "model": "jordan-4-retro",
+    "retailer": "kicks-outlet",
+    "condition": "new",
+    "url": "https://example.com/kicks-outlet/jordan-4-retro",
+    "sizes": {
+      "9": 17899,
+      "11": 17599,
+      "14": 17299,
+      "9.5": 17299
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0033",
+    "model": "jordan-4-retro",
+    "retailer": "court-and-street",
+    "condition": "new",
+    "url": "https://example.com/court-and-street/jordan-4-retro",
+    "sizes": {
+      "6": 19499,
+      "11": 20099,
+      "12": 20099,
+      "6.5": 18699,
+      "7.5": 20499,
+      "9.5": 19799,
+      "10.5": 20199
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0034",
+    "model": "jordan-4-retro",
+    "retailer": "runners-lane",
+    "condition": "new",
+    "url": "https://example.com/runners-lane/jordan-4-retro",
+    "sizes": {
+      "6": 17099,
+      "7": 17299,
+      "10": 18099,
+      "11": 18899,
+      "12": 18699,
+      "13": 17799,
+      "14": 17499,
+      "8.5": 18399,
+      "9.5": 18799,
+      "11.5": 18399
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0035",
+    "model": "jordan-4-retro",
+    "retailer": "pair-exchange",
+    "condition": "new",
+    "url": "https://example.com/pair-exchange/jordan-4-retro",
+    "sizes": {
+      "6": 14799,
+      "7": 15099,
+      "12": 15999,
+      "8.5": 15899,
+      "9.5": 15799
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0036",
+    "model": "adidas-samba-og",
+    "retailer": "pair-exchange",
+    "condition": "new",
+    "url": "https://example.com/pair-exchange/adidas-samba-og",
+    "sizes": {
+      "7": 8499,
+      "8": 8599,
+      "9": 8699,
+      "12": 8899,
+      "13": 8699,
+      "6.5": 8399,
+      "7.5": 8999,
+      "8.5": 8899,
+      "9.5": 8699,
+      "10.5": 8999,
+      "12.5": 8999,
+      "13.5": 8299
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0037",
+    "model": "adidas-samba-og",
+    "retailer": "pair-exchange",
+    "condition": "used",
+    "grade": "like new",
+    "url": "https://example.com/pair-exchange/adidas-samba-og",
+    "sizes": {
+      "11": 6699,
+      "13": 6399,
+      "6.5": 6599,
+      "10.5": 6799,
+      "11.5": 6599
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0038",
+    "model": "adidas-samba-og",
+    "retailer": "sole-depot",
+    "condition": "new",
+    "url": "https://example.com/sole-depot/adidas-samba-og",
+    "sizes": {
+      "7": 7999,
+      "8": 8699,
+      "9": 8799,
+      "12": 8599,
+      "8.5": 8699,
+      "9.5": 8799,
+      "10.5": 8699,
+      "13.5": 8399
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0039",
+    "model": "adidas-samba-og",
+    "retailer": "thrift-treads",
+    "condition": "used",
+    "grade": "like new",
+    "url": "https://example.com/thrift-treads/adidas-samba-og",
+    "sizes": {
+      "6": 5399,
+      "7": 5499,
+      "10": 5799,
+      "12": 5799,
+      "14": 5599,
+      "8.5": 5699,
+      "13.5": 5299
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0040",
+    "model": "adidas-samba-og",
+    "retailer": "stride-market",
+    "condition": "new",
+    "url": "https://example.com/stride-market/adidas-samba-og",
+    "sizes": {
+      "6": 8999,
+      "7": 9299,
+      "9": 9799,
+      "14": 9399,
+      "8.5": 9499,
+      "9.5": 9699,
+      "11.5": 9699
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0041",
+    "model": "adidas-samba-og",
+    "retailer": "stride-market",
+    "condition": "used",
+    "grade": "like new",
+    "url": "https://example.com/stride-market/adidas-samba-og",
+    "sizes": {
+      "10": 6699,
+      "11": 6399,
+      "11.5": 6699,
+      "13.5": 6099
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0042",
+    "model": "adidas-samba-og",
+    "retailer": "court-and-street",
+    "condition": "new",
+    "url": "https://example.com/court-and-street/adidas-samba-og",
+    "sizes": {
+      "7": 7699,
+      "10": 7799,
+      "11": 7599,
+      "12": 7899,
+      "7.5": 7799,
+      "9.5": 7699
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0043",
+    "model": "adidas-ultraboost-light",
+    "retailer": "sole-depot",
+    "condition": "new",
+    "url": "https://example.com/sole-depot/adidas-ultraboost-light",
+    "sizes": {
+      "7": 12399,
+      "8": 12799,
+      "6.5": 11699,
+      "7.5": 12499,
+      "13.5": 12199
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0044",
+    "model": "adidas-ultraboost-light",
+    "retailer": "pair-exchange",
+    "condition": "new",
+    "url": "https://example.com/pair-exchange/adidas-ultraboost-light",
+    "sizes": {
+      "7": 14099,
+      "14": 14399,
+      "9.5": 14699,
+      "12.5": 15299,
+      "13.5": 14399
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0045",
+    "model": "adidas-ultraboost-light",
+    "retailer": "pair-exchange",
+    "condition": "used",
+    "grade": "worn",
+    "url": "https://example.com/pair-exchange/adidas-ultraboost-light",
+    "sizes": {
+      "6": 6499,
+      "9": 6799,
+      "9.5": 6899,
+      "10.5": 6699
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0046",
+    "model": "adidas-ultraboost-light",
+    "retailer": "runners-lane",
+    "condition": "new",
+    "url": "https://example.com/runners-lane/adidas-ultraboost-light",
+    "sizes": {
+      "6": 18599,
+      "7": 19699,
+      "8": 20099,
+      "9": 19599,
+      "10": 19599,
+      "12": 19999,
+      "13": 19699,
+      "7.5": 20399,
+      "8.5": 19899,
+      "10.5": 19699,
+      "11.5": 20199,
+      "12.5": 20299
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0047",
+    "model": "adidas-ultraboost-light",
+    "retailer": "thrift-treads",
+    "condition": "used",
+    "grade": "worn",
+    "url": "https://example.com/thrift-treads/adidas-ultraboost-light",
+    "sizes": {
+      "6": 5599,
+      "7": 5699,
+      "8": 5899,
+      "9": 5899,
+      "12": 5999,
+      "14": 5499,
+      "8.5": 5899,
+      "9.5": 6099,
+      "10.5": 5999,
+      "11.5": 5799,
+      "13.5": 5899
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0048",
+    "model": "adidas-ultraboost-light",
+    "retailer": "court-and-street",
+    "condition": "new",
+    "url": "https://example.com/court-and-street/adidas-ultraboost-light",
+    "sizes": {
+      "6": 13699,
+      "7": 14399,
+      "9": 14499,
+      "13": 13899,
+      "11.5": 14799,
+      "13.5": 13499
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0049",
+    "model": "adidas-ultraboost-light",
+    "retailer": "second-sole",
+    "condition": "used",
+    "grade": "worn",
+    "url": "https://example.com/second-sole/adidas-ultraboost-light",
+    "sizes": {
+      "7": 5399,
+      "8": 5699,
+      "9": 5799,
+      "11": 5599,
+      "12": 5899,
+      "13": 5499,
+      "7.5": 5699,
+      "8.5": 5699,
+      "9.5": 5899,
+      "10.5": 5699
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0050",
+    "model": "adidas-ultraboost-light",
+    "retailer": "kicks-outlet",
+    "condition": "new",
+    "url": "https://example.com/kicks-outlet/adidas-ultraboost-light",
+    "sizes": {
+      "6": 14699,
+      "8": 14599,
+      "9": 14499,
+      "10": 14999,
+      "11": 14999,
+      "12": 14999,
+      "14": 14399,
+      "8.5": 14799,
+      "9.5": 14899,
+      "10.5": 15099,
+      "11.5": 14899,
+      "12.5": 14699,
+      "13.5": 13599
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0051",
+    "model": "adidas-gazelle",
+    "retailer": "second-sole",
+    "condition": "used",
+    "grade": "like new",
+    "url": "https://example.com/second-sole/adidas-gazelle",
+    "sizes": {
+      "6": 6499,
+      "7": 6099,
+      "8": 6599,
+      "9": 6599,
+      "13": 6499,
+      "14": 6399,
+      "6.5": 6299,
+      "7.5": 6799,
+      "9.5": 6699,
+      "12.5": 6799
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0052",
+    "model": "adidas-gazelle",
+    "retailer": "pair-exchange",
+    "condition": "new",
+    "url": "https://example.com/pair-exchange/adidas-gazelle",
+    "sizes": {
+      "7": 9899,
+      "8": 10399,
+      "9": 10699,
+      "10": 10599,
+      "11": 10699,
+      "12": 10799,
+      "6.5": 9999,
+      "7.5": 10699,
+      "8.5": 10699,
+      "9.5": 10599,
+      "10.5": 10599,
+      "11.5": 10799,
+      "13.5": 10499
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0053",
+    "model": "adidas-gazelle",
+    "retailer": "pair-exchange",
+    "condition": "used",
+    "grade": "good",
+    "url": "https://example.com/pair-exchange/adidas-gazelle",
+    "sizes": {
+      "8": 4499,
+      "10": 4499,
+      "6.5": 4199,
+      "8.5": 4399,
+      "10.5": 4299,
+      "11.5": 4299
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0054",
+    "model": "adidas-gazelle",
+    "retailer": "court-and-street",
+    "condition": "new",
+    "url": "https://example.com/court-and-street/adidas-gazelle",
+    "sizes": {
+      "6": 9399,
+      "9": 9899,
+      "12": 10099,
+      "14": 9699,
+      "7.5": 10099,
+      "8.5": 9899,
+      "9.5": 9899,
+      "10.5": 9999,
+      "11.5": 10199,
+      "13.5": 9799
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0055",
+    "model": "adidas-gazelle",
+    "retailer": "sole-depot",
+    "condition": "new",
+    "url": "https://example.com/sole-depot/adidas-gazelle",
+    "sizes": {
+      "8": 8799,
+      "10": 8999,
+      "11": 8699,
+      "12": 8799,
+      "13": 8799,
+      "6.5": 8399,
+      "8.5": 8899,
+      "9.5": 8699,
+      "10.5": 8899,
+      "12.5": 8999
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0056",
+    "model": "nb-990v6",
+    "retailer": "pair-exchange",
+    "condition": "new",
+    "url": "https://example.com/pair-exchange/nb-990v6",
+    "sizes": {
+      "6": 15599,
+      "7": 16299,
+      "9": 16999,
+      "10": 16999,
+      "13": 16499,
+      "14": 15699,
+      "7.5": 17099,
+      "9.5": 16999,
+      "10.5": 16399,
+      "11.5": 17099,
+      "12.5": 16699,
+      "13.5": 16599
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0057",
+    "model": "nb-990v6",
+    "retailer": "pair-exchange",
+    "condition": "used",
+    "grade": "like new",
+    "url": "https://example.com/pair-exchange/nb-990v6",
+    "sizes": {
+      "6": 13899,
+      "12": 14799,
+      "14": 14499,
+      "10.5": 15299,
+      "12.5": 15099,
+      "13.5": 14599
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0058",
+    "model": "nb-990v6",
+    "retailer": "runners-lane",
+    "condition": "new",
+    "url": "https://example.com/runners-lane/nb-990v6",
+    "sizes": {
+      "6": 18299,
+      "7": 18599,
+      "9": 19099,
+      "11": 19199,
+      "12": 19199,
+      "8.5": 19099,
+      "10.5": 19499,
+      "11.5": 19499,
+      "12.5": 18999
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0059",
+    "model": "nb-990v6",
+    "retailer": "thrift-treads",
+    "condition": "used",
+    "grade": "like new",
+    "url": "https://example.com/thrift-treads/nb-990v6",
+    "sizes": {
+      "11": 12199,
+      "6.5": 11799,
+      "7.5": 12199,
+      "10.5": 12099,
+      "11.5": 11999,
+      "13.5": 11699
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0060",
+    "model": "nb-990v6",
+    "retailer": "stride-market",
+    "condition": "new",
+    "url": "https://example.com/stride-market/nb-990v6",
+    "sizes": {
+      "6": 15799,
+      "7": 15399,
+      "9": 16299,
+      "10": 15999,
+      "11": 16499,
+      "14": 15899,
+      "6.5": 15699,
+      "7.5": 16299,
+      "9.5": 15899,
+      "10.5": 15899,
+      "12.5": 16299,
+      "13.5": 15799
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0061",
+    "model": "nb-990v6",
+    "retailer": "stride-market",
+    "condition": "used",
+    "grade": "worn",
+    "url": "https://example.com/stride-market/nb-990v6",
+    "sizes": {
+      "6": 8199,
+      "7": 7899,
+      "9": 8399,
+      "13": 7699,
+      "14": 7699,
+      "6.5": 7999,
+      "7.5": 8499,
+      "9.5": 8399
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0062",
+    "model": "nb-990v6",
+    "retailer": "kicks-outlet",
+    "condition": "new",
+    "url": "https://example.com/kicks-outlet/nb-990v6",
+    "sizes": {
+      "6": 17699,
+      "7": 17799,
+      "8": 19199,
+      "11": 19599,
+      "12": 19299,
+      "14": 17599,
+      "9.5": 19099,
+      "12.5": 19399
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0063",
+    "model": "nb-574",
+    "retailer": "thrift-treads",
+    "condition": "used",
+    "grade": "good",
+    "url": "https://example.com/thrift-treads/nb-574",
+    "sizes": {
+      "6": 3599,
+      "7": 3599,
+      "8": 3699,
+      "9": 3799,
+      "10": 3699,
+      "12": 3799,
+      "14": 3699,
+      "6.5": 3599,
+      "7.5": 3799,
+      "8.5": 3699,
+      "10.5": 3799,
+      "12.5": 3799,
+      "13.5": 3599
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0064",
+    "model": "nb-574",
+    "retailer": "sole-depot",
+    "condition": "new",
+    "url": "https://example.com/sole-depot/nb-574",
+    "sizes": {
+      "6": 7799,
+      "7": 7999,
+      "11": 8499,
+      "14": 8099,
+      "9.5": 8399,
+      "10.5": 8499,
+      "12.5": 8199,
+      "13.5": 8299
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0065",
+    "model": "nb-574",
+    "retailer": "runners-lane",
+    "condition": "new",
+    "url": "https://example.com/runners-lane/nb-574",
+    "sizes": {
+      "6": 6699,
+      "7": 7099,
+      "10": 7099,
+      "12": 7099,
+      "13": 6899,
+      "7.5": 7299,
+      "9.5": 6999,
+      "12.5": 7199
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0066",
+    "model": "nb-574",
+    "retailer": "pair-exchange",
+    "condition": "new",
+    "url": "https://example.com/pair-exchange/nb-574",
+    "sizes": {
+      "8": 6299,
+      "9": 6299,
+      "10": 6299,
+      "11": 6199,
+      "6.5": 6199,
+      "12.5": 6299,
+      "13.5": 6199
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0067",
+    "model": "nb-574",
+    "retailer": "second-sole",
+    "condition": "used",
+    "grade": "like new",
+    "url": "https://example.com/second-sole/nb-574",
+    "sizes": {
+      "8": 5599,
+      "11": 5499,
+      "12": 5399,
+      "14": 5399,
+      "6.5": 4999,
+      "8.5": 5599,
+      "10.5": 5499
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0068",
+    "model": "nb-574",
+    "retailer": "kicks-outlet",
+    "condition": "new",
+    "url": "https://example.com/kicks-outlet/nb-574",
+    "sizes": {
+      "9": 7099,
+      "10": 6999,
+      "12": 7199,
+      "13": 6899,
+      "6.5": 6699,
+      "9.5": 7199,
+      "11.5": 7099,
+      "12.5": 7299
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0069",
+    "model": "nb-574",
+    "retailer": "court-and-street",
+    "condition": "new",
+    "url": "https://example.com/court-and-street/nb-574",
+    "sizes": {
+      "6": 8499,
+      "7": 8799,
+      "10": 9299,
+      "12": 9199,
+      "13": 8999,
+      "6.5": 8499,
+      "7.5": 9199,
+      "8.5": 9099,
+      "9.5": 9199,
+      "11.5": 8899
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0070",
+    "model": "nb-fresh-foam-1080",
+    "retailer": "kicks-outlet",
+    "condition": "new",
+    "url": "https://example.com/kicks-outlet/nb-fresh-foam-1080",
+    "sizes": {
+      "6": 15299,
+      "7": 15599,
+      "13": 15199,
+      "6.5": 15499,
+      "7.5": 16199,
+      "8.5": 16299,
+      "9.5": 15999,
+      "10.5": 16099,
+      "11.5": 15999
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0071",
+    "model": "nb-fresh-foam-1080",
+    "retailer": "stride-market",
+    "condition": "new",
+    "url": "https://example.com/stride-market/nb-fresh-foam-1080",
+    "sizes": {
+      "6": 10299,
+      "8": 11099,
+      "12": 11199,
+      "6.5": 10699,
+      "7.5": 10999,
+      "8.5": 11099,
+      "9.5": 11299,
+      "11.5": 10799,
+      "12.5": 10999,
+      "13.5": 10399
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0072",
+    "model": "nb-fresh-foam-1080",
+    "retailer": "pair-exchange",
+    "condition": "new",
+    "url": "https://example.com/pair-exchange/nb-fresh-foam-1080",
+    "sizes": {
+      "6": 15399,
+      "7": 14899,
+      "8": 16599,
+      "12": 15899,
+      "13": 14899,
+      "14": 16099,
+      "6.5": 16099,
+      "7.5": 16099,
+      "8.5": 16099,
+      "9.5": 16599,
+      "10.5": 16399,
+      "13.5": 15799
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0073",
+    "model": "nb-fresh-foam-1080",
+    "retailer": "runners-lane",
+    "condition": "new",
+    "url": "https://example.com/runners-lane/nb-fresh-foam-1080",
+    "sizes": {
+      "7": 12599,
+      "8": 12599,
+      "9": 13099,
+      "10": 12699,
+      "11": 12699,
+      "13": 12499,
+      "14": 11999,
+      "6.5": 12799,
+      "7.5": 12999,
+      "8.5": 12999,
+      "10.5": 12799,
+      "13.5": 12199
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0074",
+    "model": "nb-fresh-foam-1080",
+    "retailer": "court-and-street",
+    "condition": "new",
+    "url": "https://example.com/court-and-street/nb-fresh-foam-1080",
+    "sizes": {
+      "6": 16499,
+      "7": 17099,
+      "8": 17299,
+      "9": 17599,
+      "10": 17399,
+      "12": 17699,
+      "14": 16299,
+      "7.5": 17699,
+      "8.5": 17699,
+      "9.5": 17799,
+      "11.5": 18099,
+      "12.5": 17599
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0075",
+    "model": "asics-gel-kayano-31",
+    "retailer": "stride-market",
+    "condition": "new",
+    "url": "https://example.com/stride-market/asics-gel-kayano-31",
+    "sizes": {
+      "6": 15899,
+      "7": 16099,
+      "8": 16199,
+      "10": 16699,
+      "12": 16699,
+      "14": 15799,
+      "7.5": 16299,
+      "9.5": 16699,
+      "11.5": 16299,
+      "12.5": 16499,
+      "13.5": 15199
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0076",
+    "model": "asics-gel-kayano-31",
+    "retailer": "stride-market",
+    "condition": "used",
+    "grade": "like new",
+    "url": "https://example.com/stride-market/asics-gel-kayano-31",
+    "sizes": {
+      "6": 10799,
+      "7": 10799,
+      "8": 11499,
+      "12": 11399,
+      "13": 10799,
+      "7.5": 11099,
+      "8.5": 11199,
+      "10.5": 11299,
+      "11.5": 11299,
+      "12.5": 11399,
+      "13.5": 10999
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0077",
+    "model": "asics-gel-kayano-31",
+    "retailer": "court-and-street",
+    "condition": "new",
+    "url": "https://example.com/court-and-street/asics-gel-kayano-31",
+    "sizes": {
+      "7": 15999,
+      "9": 17199,
+      "10": 16699,
+      "12": 16699,
+      "13": 16599,
+      "14": 16099,
+      "7.5": 16699,
+      "8.5": 17099,
+      "10.5": 16899,
+      "11.5": 17199,
+      "12.5": 16499
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0078",
+    "model": "asics-gel-kayano-31",
+    "retailer": "pair-exchange",
+    "condition": "new",
+    "url": "https://example.com/pair-exchange/asics-gel-kayano-31",
+    "sizes": {
+      "6": 16599,
+      "7": 16299,
+      "11": 17399,
+      "6.5": 16799,
+      "9.5": 17599
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0079",
+    "model": "asics-gel-kayano-31",
+    "retailer": "pair-exchange",
+    "condition": "used",
+    "grade": "good",
+    "url": "https://example.com/pair-exchange/asics-gel-kayano-31",
+    "sizes": {
+      "12": 8899,
+      "13": 8499,
+      "14": 8799,
+      "6.5": 8599,
+      "8.5": 8999
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0080",
+    "model": "asics-gel-kayano-31",
+    "retailer": "sole-depot",
+    "condition": "new",
+    "url": "https://example.com/sole-depot/asics-gel-kayano-31",
+    "sizes": {
+      "9": 15699,
+      "10": 15199,
+      "13": 14099,
+      "14": 14599,
+      "6.5": 15099,
+      "9.5": 15599,
+      "11.5": 15299,
+      "12.5": 15299
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0081",
+    "model": "asics-gel-nimbus-26",
+    "retailer": "court-and-street",
+    "condition": "new",
+    "url": "https://example.com/court-and-street/asics-gel-nimbus-26",
+    "sizes": {
+      "7": 13999,
+      "9": 14799,
+      "11": 15099,
+      "13": 13799,
+      "14": 14799,
+      "7.5": 14899,
+      "8.5": 14799,
+      "9.5": 14799,
+      "13.5": 13799
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0082",
+    "model": "asics-gel-nimbus-26",
+    "retailer": "second-sole",
+    "condition": "used",
+    "grade": "good",
+    "url": "https://example.com/second-sole/asics-gel-nimbus-26",
+    "sizes": {
+      "8": 8899,
+      "9": 8899,
+      "10": 8899,
+      "11": 8999,
+      "13": 8499,
+      "14": 8499,
+      "6.5": 8199,
+      "7.5": 8799,
+      "8.5": 9099,
+      "12.5": 8799
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0083",
+    "model": "asics-gel-nimbus-26",
+    "retailer": "stride-market",
+    "condition": "new",
+    "url": "https://example.com/stride-market/asics-gel-nimbus-26",
+    "sizes": {
+      "7": 15199,
+      "9": 16299,
+      "10": 16399,
+      "11": 16499,
+      "12": 16899,
+      "13": 16399,
+      "14": 15199,
+      "6.5": 15299,
+      "7.5": 16299,
+      "9.5": 16899,
+      "10.5": 16799,
+      "11.5": 16499,
+      "12.5": 16499
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0084",
+    "model": "asics-gel-nimbus-26",
+    "retailer": "stride-market",
+    "condition": "used",
+    "grade": "like new",
+    "url": "https://example.com/stride-market/asics-gel-nimbus-26",
+    "sizes": {
+      "6": 8399,
+      "7": 9099,
+      "8": 9099,
+      "9": 9099,
+      "10": 8899,
+      "11": 8899,
+      "12": 9099,
+      "6.5": 8899,
+      "7.5": 9199,
+      "8.5": 8999,
+      "10.5": 9299,
+      "11.5": 9299,
+      "13.5": 8699
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0085",
+    "model": "asics-gel-nimbus-26",
+    "retailer": "kicks-outlet",
+    "condition": "new",
+    "url": "https://example.com/kicks-outlet/asics-gel-nimbus-26",
+    "sizes": {
+      "6": 13699,
+      "7": 14499,
+      "8": 14699,
+      "9": 14599,
+      "11": 14599,
+      "13": 14499,
+      "14": 13799,
+      "6.5": 13799,
+      "7.5": 14799,
+      "8.5": 14299,
+      "11.5": 14599,
+      "12.5": 14299,
+      "13.5": 14199
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0086",
+    "model": "asics-gel-nimbus-26",
+    "retailer": "runners-lane",
+    "condition": "new",
+    "url": "https://example.com/runners-lane/asics-gel-nimbus-26",
+    "sizes": {
+      "6": 11599,
+      "8": 11999,
+      "9": 11799,
+      "10": 12299,
+      "11": 12299,
+      "12": 12099,
+      "13": 11499,
+      "14": 11799,
+      "7.5": 12199,
+      "9.5": 12199,
+      "11.5": 12199,
+      "12.5": 12299
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0087",
+    "model": "hoka-clifton-9",
+    "retailer": "second-sole",
+    "condition": "used",
+    "grade": "good",
+    "url": "https://example.com/second-sole/hoka-clifton-9",
+    "sizes": {
+      "6": 5799,
+      "11": 5899,
+      "12": 6099,
+      "14": 5699,
+      "7.5": 5899,
+      "8.5": 6099,
+      "9.5": 5899
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0088",
+    "model": "hoka-clifton-9",
+    "retailer": "thrift-treads",
+    "condition": "used",
+    "grade": "good",
+    "url": "https://example.com/thrift-treads/hoka-clifton-9",
+    "sizes": {
+      "7": 5699,
+      "8": 6099,
+      "10": 6099,
+      "11": 5999,
+      "12": 6099,
+      "13": 5899,
+      "14": 5899,
+      "7.5": 6199,
+      "9.5": 5999,
+      "10.5": 5999,
+      "11.5": 5999,
+      "12.5": 6099,
+      "13.5": 5999
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0089",
+    "model": "hoka-clifton-9",
+    "retailer": "sole-depot",
+    "condition": "new",
+    "url": "https://example.com/sole-depot/hoka-clifton-9",
+    "sizes": {
+      "6": 9599,
+      "7": 9799,
+      "9": 9999,
+      "10": 9799,
+      "11": 9999,
+      "12": 9899,
+      "13": 9799,
+      "8.5": 9799,
+      "10.5": 9899,
+      "11.5": 10099,
+      "12.5": 9699,
+      "13.5": 9699
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0090",
+    "model": "hoka-clifton-9",
+    "retailer": "court-and-street",
+    "condition": "new",
+    "url": "https://example.com/court-and-street/hoka-clifton-9",
+    "sizes": {
+      "7": 10499,
+      "9": 11199,
+      "11": 11099,
+      "8.5": 11099,
+      "9.5": 10999,
+      "11.5": 11099,
+      "12.5": 10799
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0091",
+    "model": "hoka-clifton-9",
+    "retailer": "stride-market",
+    "condition": "new",
+    "url": "https://example.com/stride-market/hoka-clifton-9",
+    "sizes": {
+      "6": 13499,
+      "10": 14499,
+      "12": 14199,
+      "13": 13199,
+      "6.5": 13699,
+      "7.5": 14299,
+      "10.5": 14499,
+      "11.5": 14299
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0092",
+    "model": "hoka-clifton-9",
+    "retailer": "stride-market",
+    "condition": "used",
+    "grade": "good",
+    "url": "https://example.com/stride-market/hoka-clifton-9",
+    "sizes": {
+      "6": 5999,
+      "7": 6299,
+      "10": 6499,
+      "13": 6299,
+      "8.5": 6399,
+      "12.5": 6399
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0093",
+    "model": "hoka-clifton-9",
+    "retailer": "kicks-outlet",
+    "condition": "new",
+    "url": "https://example.com/kicks-outlet/hoka-clifton-9",
+    "sizes": {
+      "11": 14899,
+      "13": 13699,
+      "6.5": 14599,
+      "10.5": 14899,
+      "11.5": 14699
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0094",
+    "model": "hoka-clifton-9",
+    "retailer": "runners-lane",
+    "condition": "new",
+    "url": "https://example.com/runners-lane/hoka-clifton-9",
+    "sizes": {
+      "6": 9999,
+      "7": 10099,
+      "8": 10399,
+      "10": 10499,
+      "11": 10399,
+      "12": 10299,
+      "14": 10099,
+      "6.5": 10199,
+      "7.5": 10299,
+      "10.5": 10499,
+      "11.5": 10699,
+      "12.5": 10399,
+      "13.5": 10099
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0095",
+    "model": "hoka-bondi-8",
+    "retailer": "second-sole",
+    "condition": "used",
+    "grade": "good",
+    "url": "https://example.com/second-sole/hoka-bondi-8",
+    "sizes": {
+      "6": 6999,
+      "7": 6999,
+      "8": 7399,
+      "11": 7299,
+      "6.5": 7299,
+      "8.5": 7499,
+      "10.5": 7299,
+      "13.5": 6999
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0096",
+    "model": "hoka-bondi-8",
+    "retailer": "court-and-street",
+    "condition": "new",
+    "url": "https://example.com/court-and-street/hoka-bondi-8",
+    "sizes": {
+      "7": 15399,
+      "10": 16699,
+      "12": 16299,
+      "8.5": 16699,
+      "10.5": 16799,
+      "11.5": 16499,
+      "12.5": 16399
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0097",
+    "model": "hoka-bondi-8",
+    "retailer": "pair-exchange",
+    "condition": "new",
+    "url": "https://example.com/pair-exchange/hoka-bondi-8",
+    "sizes": {
+      "6": 13099,
+      "7": 13399,
+      "8": 13899,
+      "9": 13499,
+      "10": 13399,
+      "13": 12699,
+      "14": 13099,
+      "6.5": 12999,
+      "8.5": 13999,
+      "9.5": 13599,
+      "11.5": 13499,
+      "12.5": 13899,
+      "13.5": 12599
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0098",
+    "model": "hoka-bondi-8",
+    "retailer": "thrift-treads",
+    "condition": "used",
+    "grade": "like new",
+    "url": "https://example.com/thrift-treads/hoka-bondi-8",
+    "sizes": {
+      "7": 9599,
+      "8": 9599,
+      "11": 9499,
+      "10.5": 9799,
+      "12.5": 9899
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0099",
+    "model": "hoka-bondi-8",
+    "retailer": "runners-lane",
+    "condition": "new",
+    "url": "https://example.com/runners-lane/hoka-bondi-8",
+    "sizes": {
+      "9": 12499,
+      "11": 12499,
+      "12": 12199,
+      "7.5": 11999,
+      "9.5": 12299,
+      "10.5": 11999
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0100",
+    "model": "brooks-ghost-16",
+    "retailer": "court-and-street",
+    "condition": "new",
+    "url": "https://example.com/court-and-street/brooks-ghost-16",
+    "sizes": {
+      "6": 13399,
+      "10": 14799,
+      "12": 14299,
+      "14": 13499,
+      "7.5": 14599
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0101",
+    "model": "brooks-ghost-16",
+    "retailer": "sole-depot",
+    "condition": "new",
+    "url": "https://example.com/sole-depot/brooks-ghost-16",
+    "sizes": {
+      "7": 11699,
+      "8": 11899,
+      "9": 11699,
+      "11": 11599,
+      "12": 11899,
+      "6.5": 10899,
+      "8.5": 12099,
+      "10.5": 11899,
+      "11.5": 11899,
+      "12.5": 11599
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0102",
+    "model": "brooks-ghost-16",
+    "retailer": "stride-market",
+    "condition": "new",
+    "url": "https://example.com/stride-market/brooks-ghost-16",
+    "sizes": {
+      "9": 15299,
+      "11": 15199,
+      "12": 15299,
+      "6.5": 13999,
+      "7.5": 15299,
+      "11.5": 15199,
+      "12.5": 14899,
+      "13.5": 13999
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0103",
+    "model": "brooks-ghost-16",
+    "retailer": "pair-exchange",
+    "condition": "new",
+    "url": "https://example.com/pair-exchange/brooks-ghost-16",
+    "sizes": {
+      "6": 13199,
+      "9": 14399,
+      "10": 13799,
+      "13": 13199,
+      "8.5": 14499,
+      "10.5": 14199,
+      "11.5": 14199,
+      "12.5": 14199,
+      "13.5": 13399
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0104",
+    "model": "brooks-ghost-16",
+    "retailer": "pair-exchange",
+    "condition": "used",
+    "grade": "like new",
+    "url": "https://example.com/pair-exchange/brooks-ghost-16",
+    "sizes": {
+      "6": 8799,
+      "8": 9399,
+      "10": 9299,
+      "11": 9499,
+      "12": 9599,
+      "13": 9199,
+      "6.5": 8799,
+      "7.5": 9399,
+      "8.5": 9599,
+      "9.5": 9699,
+      "11.5": 9599,
+      "13.5": 9099
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0105",
+    "model": "brooks-ghost-16",
+    "retailer": "thrift-treads",
+    "condition": "used",
+    "grade": "worn",
+    "url": "https://example.com/thrift-treads/brooks-ghost-16",
+    "sizes": {
+      "6": 3799,
+      "8": 3999,
+      "9": 4099,
+      "10": 3999,
+      "11": 4099,
+      "12": 4099,
+      "14": 3799,
+      "6.5": 3899,
+      "8.5": 3999,
+      "9.5": 3999,
+      "13.5": 3799
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0106",
+    "model": "brooks-ghost-16",
+    "retailer": "kicks-outlet",
+    "condition": "new",
+    "url": "https://example.com/kicks-outlet/brooks-ghost-16",
+    "sizes": {
+      "7": 9799,
+      "14": 10099,
+      "6.5": 10099,
+      "8.5": 10599,
+      "11.5": 10399,
+      "13.5": 10399
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0107",
+    "model": "brooks-ghost-16",
+    "retailer": "second-sole",
+    "condition": "used",
+    "grade": "good",
+    "url": "https://example.com/second-sole/brooks-ghost-16",
+    "sizes": {
+      "8": 6799,
+      "11": 6699,
+      "13": 6399,
+      "8.5": 6599,
+      "10.5": 6799,
+      "11.5": 6499
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0108",
+    "model": "converse-chuck-70-high",
+    "retailer": "runners-lane",
+    "condition": "new",
+    "url": "https://example.com/runners-lane/converse-chuck-70-high",
+    "sizes": {
+      "7": 6099,
+      "11": 6299,
+      "12": 6399,
+      "6.5": 5899,
+      "9.5": 6299,
+      "10.5": 6499,
+      "11.5": 6299,
+      "12.5": 6299
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0109",
+    "model": "converse-chuck-70-high",
+    "retailer": "court-and-street",
+    "condition": "new",
+    "url": "https://example.com/court-and-street/converse-chuck-70-high",
+    "sizes": {
+      "6": 9099,
+      "7": 9799,
+      "8": 10099,
+      "10": 9999,
+      "14": 9199,
+      "6.5": 9699,
+      "7.5": 9999,
+      "10.5": 9899,
+      "12.5": 9899,
+      "13.5": 9199
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0110",
+    "model": "converse-chuck-70-high",
+    "retailer": "kicks-outlet",
+    "condition": "new",
+    "url": "https://example.com/kicks-outlet/converse-chuck-70-high",
+    "sizes": {
+      "11": 6499,
+      "6.5": 5899,
+      "8.5": 6399,
+      "9.5": 6399,
+      "10.5": 6399
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0111",
+    "model": "converse-chuck-70-high",
+    "retailer": "second-sole",
+    "condition": "used",
+    "grade": "good",
+    "url": "https://example.com/second-sole/converse-chuck-70-high",
+    "sizes": {
+      "6": 4599,
+      "7": 4899,
+      "9": 4899,
+      "11": 4999,
+      "13": 4799,
+      "14": 4799,
+      "8.5": 4999,
+      "11.5": 4899,
+      "12.5": 4999,
+      "13.5": 4699
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0112",
+    "model": "vans-old-skool",
+    "retailer": "sole-depot",
+    "condition": "new",
+    "url": "https://example.com/sole-depot/vans-old-skool",
+    "sizes": {
+      "8": 6799,
+      "9": 6699,
+      "10": 6599,
+      "12": 6699,
+      "13": 6599,
+      "6.5": 6299,
+      "7.5": 6699,
+      "8.5": 6799,
+      "10.5": 6899
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0113",
+    "model": "vans-old-skool",
+    "retailer": "second-sole",
+    "condition": "used",
+    "grade": "like new",
+    "url": "https://example.com/second-sole/vans-old-skool",
+    "sizes": {
+      "6": 4399,
+      "9": 4599,
+      "11": 4399,
+      "12": 4499,
+      "13": 4299,
+      "14": 4399,
+      "8.5": 4599,
+      "9.5": 4599,
+      "12.5": 4399
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0114",
+    "model": "vans-old-skool",
+    "retailer": "kicks-outlet",
+    "condition": "new",
+    "url": "https://example.com/kicks-outlet/vans-old-skool",
+    "sizes": {
+      "8": 6399,
+      "10": 6399,
+      "14": 6299,
+      "7.5": 6299,
+      "8.5": 6399,
+      "9.5": 6199,
+      "10.5": 6199,
+      "11.5": 6299,
+      "12.5": 6199
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0115",
+    "model": "vans-old-skool",
+    "retailer": "runners-lane",
+    "condition": "new",
+    "url": "https://example.com/runners-lane/vans-old-skool",
+    "sizes": {
+      "6": 5499,
+      "9": 5699,
+      "10": 5599,
+      "11": 5599,
+      "12": 5799,
+      "13": 5199,
+      "14": 5599,
+      "6.5": 5399,
+      "7.5": 5599,
+      "9.5": 5499,
+      "13.5": 5499
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0116",
+    "model": "vans-old-skool",
+    "retailer": "court-and-street",
+    "condition": "new",
+    "url": "https://example.com/court-and-street/vans-old-skool",
+    "sizes": {
+      "6": 5599,
+      "7": 5499,
+      "10": 5899,
+      "11": 5899,
+      "12": 5799,
+      "13": 5799,
+      "14": 5799,
+      "6.5": 5699,
+      "7.5": 5899,
+      "10.5": 5999,
+      "11.5": 5899,
+      "12.5": 5999,
+      "13.5": 5499
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0117",
+    "model": "vans-old-skool",
+    "retailer": "stride-market",
+    "condition": "new",
+    "url": "https://example.com/stride-market/vans-old-skool",
+    "sizes": {
+      "6": 6899,
+      "8": 7599,
+      "10": 7299,
+      "12": 7499,
+      "14": 6999,
+      "6.5": 7199,
+      "7.5": 7499,
+      "8.5": 7599,
+      "9.5": 7499,
+      "11.5": 7299,
+      "12.5": 7299
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0118",
+    "model": "puma-speedcat",
+    "retailer": "runners-lane",
+    "condition": "new",
+    "url": "https://example.com/runners-lane/puma-speedcat",
+    "sizes": {
+      "9": 6799,
+      "10": 6699,
+      "12": 6599,
+      "13": 6499,
+      "6.5": 6499,
+      "10.5": 6599,
+      "12.5": 6499
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0119",
+    "model": "puma-speedcat",
+    "retailer": "kicks-outlet",
+    "condition": "new",
+    "url": "https://example.com/kicks-outlet/puma-speedcat",
+    "sizes": {
+      "8": 7499,
+      "9": 7699,
+      "12": 7399,
+      "14": 7399,
+      "6.5": 7399,
+      "8.5": 7499,
+      "9.5": 7599,
+      "10.5": 7499,
+      "11.5": 7499,
+      "12.5": 7499
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0120",
+    "model": "puma-speedcat",
+    "retailer": "court-and-street",
+    "condition": "new",
+    "url": "https://example.com/court-and-street/puma-speedcat",
+    "sizes": {
+      "7": 8399,
+      "9": 8499,
+      "10": 8799,
+      "6.5": 8099,
+      "7.5": 8899,
+      "8.5": 8699,
+      "10.5": 8799,
+      "13.5": 8299
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0121",
+    "model": "puma-speedcat",
+    "retailer": "sole-depot",
+    "condition": "new",
+    "url": "https://example.com/sole-depot/puma-speedcat",
+    "sizes": {
+      "6": 6599,
+      "10": 6999,
+      "12": 6999,
+      "13": 6399,
+      "6.5": 6699,
+      "9.5": 6999,
+      "11.5": 6799,
+      "12.5": 6899
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0122",
+    "model": "puma-speedcat",
+    "retailer": "stride-market",
+    "condition": "new",
+    "url": "https://example.com/stride-market/puma-speedcat",
+    "sizes": {
+      "9": 8799,
+      "12": 8899,
+      "14": 8799,
+      "6.5": 8399,
+      "8.5": 8799,
+      "9.5": 8899,
+      "11.5": 8999,
+      "12.5": 8899,
+      "13.5": 8299
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0123",
+    "model": "puma-speedcat",
+    "retailer": "stride-market",
+    "condition": "used",
+    "grade": "like new",
+    "url": "https://example.com/stride-market/puma-speedcat",
+    "sizes": {
+      "6": 5499,
+      "7": 5599,
+      "12": 5599,
+      "13": 5499,
+      "14": 5499,
+      "12.5": 5599
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0124",
+    "model": "nike-metcon-9",
+    "retailer": "court-and-street",
+    "condition": "new",
+    "url": "https://example.com/court-and-street/nike-metcon-9",
+    "sizes": {
+      "6": 12599,
+      "7": 13199,
+      "8": 13599,
+      "11": 13699,
+      "12": 13599,
+      "14": 13299,
+      "6.5": 13399,
+      "7.5": 13499,
+      "8.5": 13699,
+      "10.5": 13699,
+      "13.5": 13199
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0125",
+    "model": "nike-metcon-9",
+    "retailer": "second-sole",
+    "condition": "used",
+    "grade": "like new",
+    "url": "https://example.com/second-sole/nike-metcon-9",
+    "sizes": {
+      "8": 11099,
+      "9": 10899,
+      "10": 10699,
+      "12": 10699,
+      "14": 10499,
+      "8.5": 10899,
+      "9.5": 10699,
+      "10.5": 10599,
+      "12.5": 11099,
+      "13.5": 10099
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0126",
+    "model": "nike-metcon-9",
+    "retailer": "pair-exchange",
+    "condition": "new",
+    "url": "https://example.com/pair-exchange/nike-metcon-9",
+    "sizes": {
+      "7": 11399,
+      "8": 11999,
+      "13": 11199,
+      "12.5": 11999
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0127",
+    "model": "nike-metcon-9",
+    "retailer": "pair-exchange",
+    "condition": "used",
+    "grade": "like new",
+    "url": "https://example.com/pair-exchange/nike-metcon-9",
+    "sizes": {
+      "6": 9599,
+      "7": 9899,
+      "9": 10299,
+      "11": 10099,
+      "14": 9499,
+      "6.5": 9499,
+      "8.5": 10299,
+      "10.5": 9899,
+      "11.5": 9799,
+      "13.5": 9999
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0128",
+    "model": "nike-metcon-9",
+    "retailer": "thrift-treads",
+    "condition": "used",
+    "grade": "worn",
+    "url": "https://example.com/thrift-treads/nike-metcon-9",
+    "sizes": {
+      "6": 3799,
+      "7": 3899,
+      "8": 4199,
+      "9": 3999,
+      "13": 3999,
+      "14": 3999,
+      "8.5": 4099,
+      "9.5": 4199,
+      "10.5": 3999,
+      "11.5": 4199,
+      "13.5": 3899
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0129",
+    "model": "reebok-nano-x4",
+    "retailer": "kicks-outlet",
+    "condition": "new",
+    "url": "https://example.com/kicks-outlet/reebok-nano-x4",
+    "sizes": {
+      "9": 13199,
+      "13": 12899,
+      "11.5": 13099,
+      "13.5": 12799
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0130",
+    "model": "reebok-nano-x4",
+    "retailer": "sole-depot",
+    "condition": "new",
+    "url": "https://example.com/sole-depot/reebok-nano-x4",
+    "sizes": {
+      "6": 10499,
+      "11": 10599,
+      "7.5": 10899,
+      "11.5": 10599,
+      "12.5": 10599
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0131",
+    "model": "reebok-nano-x4",
+    "retailer": "runners-lane",
+    "condition": "new",
+    "url": "https://example.com/runners-lane/reebok-nano-x4",
+    "sizes": {
+      "6": 9099,
+      "8": 10099,
+      "10": 9699,
+      "12": 9899,
+      "13": 9399,
+      "14": 9499,
+      "6.5": 9199,
+      "7.5": 10099,
+      "8.5": 9999,
+      "12.5": 9999
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0132",
+    "model": "reebok-nano-x4",
+    "retailer": "stride-market",
+    "condition": "new",
+    "url": "https://example.com/stride-market/reebok-nano-x4",
+    "sizes": {
+      "8": 11199,
+      "9": 11299,
+      "10": 11199,
+      "12": 10999,
+      "6.5": 10399,
+      "7.5": 10799,
+      "8.5": 11299,
+      "9.5": 11199,
+      "10.5": 11199,
+      "11.5": 10899,
+      "12.5": 10799
+    },
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "l0133",
+    "model": "reebok-nano-x4",
+    "retailer": "thrift-treads",
+    "condition": "used",
+    "grade": "good",
+    "url": "https://example.com/thrift-treads/reebok-nano-x4",
+    "sizes": {
+      "7": 5999,
+      "8": 6499,
+      "9": 6399,
+      "10": 6599,
+      "12": 6299,
+      "13": 5999,
+      "14": 6099,
+      "9.5": 6499,
+      "10.5": 6599,
+      "13.5": 6299
+    },
+    "updated": "2026-11-20"
+  }
+]

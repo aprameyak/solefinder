@@ -1,0 +1,10 @@
+[
+  { "id": "sole-depot", "name": "Sole Depot", "url": "https://example.com/sole-depot", "conditions": ["new"], "shipping": 795, "freeOver": 10000 },
+  { "id": "kicks-outlet", "name": "Kicks Outlet", "url": "https://example.com/kicks-outlet", "conditions": ["new"], "shipping": 599, "freeOver": 7500 },
+  { "id": "runners-lane", "name": "Runners Lane", "url": "https://example.com/runners-lane", "conditions": ["new"], "shipping": 0, "freeOver": 0 },
+  { "id": "court-and-street", "name": "Court & Street", "url": "https://example.com/court-and-street", "conditions": ["new"], "shipping": 895, "freeOver": 15000 },
+  { "id": "second-sole", "name": "Second Sole", "url": "https://example.com/second-sole", "conditions": ["used"], "shipping": 899, "freeOver": 12000 },
+  { "id": "thrift-treads", "name": "Thrift Treads", "url": "https://example.com/thrift-treads", "conditions": ["used"], "shipping": 650, "freeOver": 0 },
+  { "id": "pair-exchange", "name": "Pair Exchange", "url": "https://example.com/pair-exchange", "conditions": ["new", "used"], "shipping": 1000, "freeOver": 20000 },
+  { "id": "stride-market", "name": "Stride Market", "url": "https://example.com/stride-market", "conditions": ["new", "used"], "shipping": 700, "freeOver": 9900 }
+]
