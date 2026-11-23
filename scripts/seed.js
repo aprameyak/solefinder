@@ -32,9 +32,9 @@ const allSizes = []
 for (let s = 6; s <= 14; s += 0.5) allSizes.push(s)
 
 const grades = [
-  { name: 'like new', low: 0.55, high: 0.75 },
-  { name: 'good', low: 0.4, high: 0.58 },
-  { name: 'worn', low: 0.25, high: 0.42 }
+  { name: 'like new', low: 0.65, high: 0.85 },
+  { name: 'good', low: 0.5, high: 0.68 },
+  { name: 'worn', low: 0.35, high: 0.52 }
 ]
 
 const endCents = (cents) => Math.round(cents / 100) * 100 - 1
