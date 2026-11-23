@@ -145,6 +145,7 @@ export function facets(catalog) {
   const brands = [...new Set(catalog.models.map((m) => m.brand))].sort()
   const categories = [...new Set(catalog.models.map((m) => m.category))].sort()
   return {
+    sample: catalog.retailers.some((r) => r.sample === true),
     brands,
     categories,
     sizes: [...sizes].sort((a, b) => a - b),

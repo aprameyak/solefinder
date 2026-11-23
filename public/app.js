@@ -208,6 +208,10 @@ async function start() {
   fill('retailers', facets.retailers.map((r) => ({ id: r.id, label: r.name })), selectedFrom(params, 'retailer'))
   applyParams(params)
 
+  $('disclaimer').textContent = facets.sample
+    ? "Some or all prices shown are sample data from fictional retailers. Always confirm the final price on the retailer's site."
+    : "Prices come from retailer feeds and may have changed. Always confirm the final price on the retailer's site."
+
   $('filters').addEventListener('change', () => schedule(0))
   $('q').addEventListener('input', () => schedule(250))
   $('minPrice').addEventListener('input', () => schedule(400))

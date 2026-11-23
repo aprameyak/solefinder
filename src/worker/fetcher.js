@@ -1,8 +1,22 @@
+import { lookup as dnsLookup } from 'node:dns/promises'
+import { isIP } from 'node:net'
 import { parseRobots, isAllowed } from './robots.js'
 
 const privateHost = /^(localhost|.*\.local|.*\.internal|0\.0\.0\.0|127\.|10\.|192\.168\.|169\.254\.|172\.(1[6-9]|2\d|3[01])\.|\[?::1\]?$|\[?f[cd][0-9a-f]{2}:)/i
 
 export class BlockedError extends Error {}
+
+export function isPrivateAddress(address) {
+  const ip = address.toLowerCase().replace(/^\[|\]$/g, '')
+  const mapped = ip.match(/^::ffff:(\d+\.\d+\.\d+\.\d+)$/)
+  if (mapped) return isPrivateAddress(mapped[1])
+  if (isIP(ip) === 4) {
+    const [a, b] = ip.split('.').map(Number)
+    return a === 0 || a === 10 || a === 127 || (a === 169 && b === 254) || (a === 172 && b >= 16 && b <= 31) || (a === 192 && b === 168) || (a === 100 && b >= 64 && b <= 127) || a >= 224
+  }
+  if (isIP(ip) === 6) return ip === '::' || ip === '::1' || /^f[cd]/.test(ip) || /^fe[89ab]/.test(ip)
+  return false
+}
 
 async function readCapped(res, maxBytes) {
   const declared = Number(res.headers.get('content-length') || 0)
@@ -30,6 +44,7 @@ export function createFetcher(options = {}) {
     timeoutMs = 20000,
     maxBytes = 5 * 1024 * 1024,
     allowLocal = false,
+    lookup = (host) => dnsLookup(host, { all: true }),
     respectRobots = true,
     fetchImpl = fetch,
     sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms)),
@@ -45,7 +60,21 @@ export function createFetcher(options = {}) {
     if (!allowLocal && privateHost.test(url.hostname)) throw new BlockedError('private hosts are not allowed')
   }
 
+  async function resolveSafe(url) {
+    if (allowLocal || isIP(url.hostname.replace(/^\[|\]$/g, ''))) return
+    let addresses
+    try {
+      addresses = await lookup(url.hostname)
+    } catch {
+      throw new BlockedError('hostname did not resolve')
+    }
+    if (!addresses.length || addresses.some((a) => isPrivateAddress(a.address))) {
+      throw new BlockedError('hostname resolves to a private address')
+    }
+  }
+
   async function raw(url) {
+    await resolveSafe(url)
     const res = await fetchImpl(url, {
       redirect: 'manual',
       headers: { 'User-Agent': agent, Accept: 'text/html,application/xhtml+xml,text/plain,*/*;q=0.5' },
@@ -88,6 +117,7 @@ export function createFetcher(options = {}) {
   async function get(input) {
     const url = new URL(input)
     check(url)
+    await resolveSafe(url)
 
     const robots = respectRobots ? await robotsFor(url) : { rules: [], delay: 0 }
     if (!isAllowed(robots, url.pathname + url.search)) throw new BlockedError('disallowed by robots.txt')

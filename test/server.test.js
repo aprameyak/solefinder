@@ -109,3 +109,8 @@ test('unknown files and folders are 404', async () => {
     assert.equal(res.status, 404, path)
   }
 })
+
+test('facets say when the data is sample data', async () => {
+  const { body } = await getJson('/api/facets')
+  assert.equal(body.sample, true)
+})

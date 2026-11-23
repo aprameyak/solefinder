@@ -231,3 +231,26 @@ test('disabled sources are skipped', async () => {
 test('sources file must have unique ids', () => {
   assert.throws(() => loadSources(new URL('./fixtures/dupe-sources.json', import.meta.url).pathname), /unique id/)
 })
+
+import { isPrivateAddress } from '../src/worker/fetcher.js'
+
+test('private and reserved addresses are recognized', () => {
+  for (const ip of ['127.0.0.1', '10.1.2.3', '172.16.0.1', '172.31.255.1', '192.168.0.9', '169.254.169.254', '100.64.0.1', '0.0.0.0', '::1', 'fd12::1', 'fe80::1', '::ffff:127.0.0.1', '[::1]']) {
+    assert.equal(isPrivateAddress(ip), true, ip)
+  }
+  for (const ip of ['8.8.8.8', '172.32.0.1', '93.184.216.34', '2606:4700::1111']) {
+    assert.equal(isPrivateAddress(ip), false, ip)
+  }
+})
+
+test('a hostname that resolves to a private address is blocked', async () => {
+  const f = createFetcher({ delayMs: 0, lookup: async () => [{ address: '10.0.0.5', family: 4 }] })
+  await assert.rejects(f.get('https://shoes.example.com/x'), /private address/)
+  const mixed = createFetcher({ delayMs: 0, lookup: async () => [{ address: '93.184.216.34', family: 4 }, { address: '127.0.0.1', family: 4 }] })
+  await assert.rejects(mixed.get('https://shoes.example.com/x'), /private address/)
+})
+
+test('a hostname that does not resolve is blocked', async () => {
+  const f = createFetcher({ delayMs: 0, lookup: async () => { throw new Error('ENOTFOUND') } })
+  await assert.rejects(f.get('https://nope.example.com/x'), /did not resolve/)
+})
