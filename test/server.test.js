@@ -91,3 +91,21 @@ test('malformed percent encoding is a 400', async () => {
   const raw = await rawRequest('/%E0%A4%A')
   assert.match(raw, /HTTP\/1\.1 400/)
 })
+
+test('serves the front end', async () => {
+  const page = await fetch(base + '/')
+  assert.equal(page.status, 200)
+  assert.match(page.headers.get('content-type'), /text\/html/)
+  assert.match(await page.text(), /SoleFinder/)
+  for (const asset of ['/app.js', '/styles.css']) {
+    const res = await fetch(base + asset)
+    assert.equal(res.status, 200, asset)
+  }
+})
+
+test('unknown files and folders are 404', async () => {
+  for (const path of ['/missing.js', '/data/models.json', '/src/server.js']) {
+    const res = await fetch(base + path)
+    assert.equal(res.status, 404, path)
+  }
+})

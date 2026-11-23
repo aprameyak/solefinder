@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SoleFinder</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <h1>SoleFinder</h1>
+      <p class="tagline">Every retailer, one price list. New and used.</p>
+    </div>
+  </header>
+
+  <main class="wrap layout">
+    <aside class="filters" id="filters">
+      <div class="filters-head">
+        <h2>Filters</h2>
+        <button type="button" class="link" id="clear">Clear all</button>
+      </div>
+
+      <label class="field">
+        <span>Search</span>
+        <input type="search" id="q" placeholder="Brand or model" maxlength="100" autocomplete="off">
+      </label>
+
+      <fieldset>
+        <legend>Size (US men's)</legend>
+        <div class="chips" id="sizes"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Condition</legend>
+        <div class="segmented" id="condition">
+          <label><input type="radio" name="condition" value="any" checked><span>Any</span></label>
+          <label><input type="radio" name="condition" value="new"><span>New</span></label>
+          <label><input type="radio" name="condition" value="used"><span>Used</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Price</legend>
+        <div class="range">
+          <input type="number" id="minPrice" min="0" max="999999" step="1" placeholder="Min" inputmode="numeric" aria-label="Minimum price">
+          <span>to</span>
+          <input type="number" id="maxPrice" min="0" max="999999" step="1" placeholder="Max" inputmode="numeric" aria-label="Maximum price">
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Brand</legend>
+        <div class="checks" id="brands"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Model</legend>
+        <div class="checks tall" id="models"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Category</legend>
+        <div class="checks" id="categories"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Retailer</legend>
+        <div class="checks" id="retailers"></div>
+      </fieldset>
+    </aside>
+
+    <section class="results" aria-live="polite">
+      <div class="bar">
+        <p id="summary">Loading...</p>
+        <label class="sort">
+          <span>Sort by</span>
+          <select id="sort">
+            <option value="price">Best price</option>
+            <option value="discount">Biggest discount</option>
+            <option value="name">Name</option>
+          </select>
+        </label>
+      </div>
+      <div id="list"></div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>Prices shown are sample data from fictional retailers. Always confirm the final price on the retailer's site.</p>
+  </footer>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
