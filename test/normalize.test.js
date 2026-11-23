@@ -61,7 +61,7 @@ test('titles match the right catalog model', () => {
 test('unknown or wrong-brand titles do not match', () => {
   assert.equal(matchModel('Nike Totally Unknown Shoe', models), null)
   assert.equal(matchModel('Puma Air Max 90', models), null)
-  assert.equal(matchModel('Air Jordan 3 Retro', models), null)
+  assert.equal(matchModel('Air Jordan 2 Retro', models), null)
   assert.equal(matchModel('', models), null)
 })
 
@@ -71,4 +71,23 @@ test('ambiguous titles do not match', () => {
     { id: 'b', brand: 'Nike', name: 'Pegasus' }
   ]
   assert.equal(matchModel('Nike Pegasus', twins), null)
+})
+
+test('similar models in the bigger catalog resolve to the most specific one', () => {
+  const id = (title) => matchModel(title, models)?.id
+  assert.equal(id('adidas Gazelle Indoor Blue'), 'adidas-gazelle-indoor')
+  assert.equal(id('adidas Gazelle Bold'), 'adidas-gazelle')
+  assert.equal(id('Nike SB Dunk Low Pro'), 'nike-sb-dunk-low')
+  assert.equal(id('Nike Dunk Low Retro'), 'nike-dunk-low')
+  assert.equal(id('Air Jordan 1 Low OG'), 'jordan-air-jordan-1-low')
+  assert.equal(id('Air Jordan 1 Retro High OG'), 'jordan-1-retro-high')
+  assert.equal(id('Vans Old Skool Pro Black'), 'vans-old-skool-pro')
+  assert.equal(id('Vans Old Skool Black'), 'vans-old-skool')
+  assert.equal(id('Converse Chuck 70 Low Top'), 'converse-chuck-70-low-top')
+})
+
+test('catalog ids and names are unique', () => {
+  assert.equal(new Set(models.map((m) => m.id)).size, models.length)
+  assert.equal(new Set(models.map((m) => `${m.brand} ${m.name}`)).size, models.length)
+  assert.ok(models.length >= 140)
 })
