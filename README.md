@@ -1,6 +1,6 @@
 # SoleFinder
 
-A shoe price aggregator. Search by size, price, model, brand, category, condition and retailer, and see every retailer's price for a shoe in one list, new and used. It does not sell anything, it links out to the retailer.
+A shoe price aggregator. Search by size, price, model, brand, category, condition and retailer, and see every retailer's price for a shoe in one list, new and used. It does not sell anything. Every offer links out to the retailer.
 
 The product spec is in [docs/PRD.md](docs/PRD.md).
 

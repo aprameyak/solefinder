@@ -21,10 +21,9 @@ Done:
 - Worker that runs feeds and schema.org product pages on a schedule, obeying robots.txt, with a guard against wiping a retailer's data.
 - Feed importer that reads a retailer product feed (CSV), normalizes titles, sizes, prices and conditions, matches items to catalog models, and merges per retailer. Dry run by default, validates before writing, never guesses on unmatched items.
 
-Needs an account or key from the owner (I can't create these):
+Blocked on accounts and keys:
 - **Affiliate network accounts** (Impact, CJ, Rakuten, Awin). Approved merchants provide product feeds, usually CSV or XML. This is the main route to new retail prices and is also how the site earns money. Each merchant has its own approval and terms.
-- **eBay developer keys** for used and resale inventory through the Browse API. Needs a free developer account. Not built yet because the response shape for size and condition has to be checked against real responses.
-- Per feed: one small config in `feeds/` mapping its columns, then `npm run ingest -- feeds/<name>.json --write`.
+- **eBay developer keys** for used and resale inventory through the Browse API. Needs a free developer account. Not built yet because its size and condition fields need to be checked against real responses first.
 
 Still to build:
 - XML/TSV feed support (some networks only offer XML).
@@ -37,7 +36,7 @@ Exit: at least 3 real retailers and 500+ models, every price traceable to a feed
 ## Phase 2: Trust and freshness
 
 - Show "updated X ago" on every offer and hide listings older than a set age.
-- Run ingestion on a schedule and keep a log of each run (rows, rejects, changes). Alert when a feed breaks or shrinks suddenly.
+- Alert when a feed breaks or shrinks suddenly. The worker already runs on a schedule and logs each run to `logs/worker.log`.
 - Out-of-stock handling: drop sizes that disappear from a feed.
 - Outbound link redirect that records clicks (needed for affiliate tracking and to measure which retailers matter). Affiliate disclosure on the site.
 - Used listings: standard grade definitions shown to the user, and the seller's return policy.

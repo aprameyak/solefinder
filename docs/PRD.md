@@ -22,7 +22,7 @@ Finding a specific shoe in a specific size at a good price means opening a dozen
 1. Search across retailers in one place and see every option for a shoe, ranked by real cost (item price plus shipping).
 2. Filter by anything a shopper cares about: size, price, model, brand, category, condition, retailer.
 3. Allow multiple values for size, model and brand in a single search.
-4. Show how good a deal is compared to the original retail price.
+4. Show how good a deal is, against the original retail price and against what the market is charging.
 5. Always link out to the retailer's own listing.
 
 ## Non-goals
@@ -56,7 +56,7 @@ Results are grouped by model. Each model shows:
 
 - brand, name, category, original retail price
 - the best total price found and the discount against retail
-- a table of every retailer offer for that model: retailer, condition, matching sizes with their prices, shipping, total, and a link out
+- a table of every retailer offer for that model: retailer, condition, matching sizes with their prices, a deal rating, shipping, total, and a link out
 
 Offers inside a model are sorted by total cost, lowest first. The cheapest offer is marked as the best deal.
 
@@ -67,6 +67,7 @@ Offers inside a model are sorted by total cost, lowest first. The cheapest offer
 - When several sizes match, the offer's headline price is the lowest matching size, and all matching sizes are listed with their own prices.
 - Shipping is a flat fee per retailer with an optional free shipping threshold.
 - Discount = (retail price - item price) / retail price, rounded to a whole percent. Shown only when positive.
+- Deal rating compares an offer's item price to the market price, which is the median across retailers' listings for the same model and condition. At least 3 listings are needed or no rating is shown. 15% or more below market is great, 5% to 15% below is good, within 5% is fair, and 5% or more above is high.
 
 ## Data model
 
