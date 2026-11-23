@@ -11,6 +11,7 @@
     "start": "node src/server.js",
     "test": "node --test",
     "seed": "node scripts/seed.js",
-    "ingest": "node scripts/ingest.js"
+    "ingest": "node scripts/ingest.js",
+    "worker": "node scripts/worker.js"
   }
 }

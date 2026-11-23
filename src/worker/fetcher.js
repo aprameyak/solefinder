@@ -1,0 +1,114 @@
+import { parseRobots, isAllowed } from './robots.js'
+
+const privateHost = /^(localhost|.*\.local|.*\.internal|0\.0\.0\.0|127\.|10\.|192\.168\.|169\.254\.|172\.(1[6-9]|2\d|3[01])\.|\[?::1\]?$|\[?f[cd][0-9a-f]{2}:)/i
+
+export class BlockedError extends Error {}
+
+async function readCapped(res, maxBytes) {
+  const declared = Number(res.headers.get('content-length') || 0)
+  if (declared > maxBytes) throw new Error('response too large')
+  const reader = res.body.getReader()
+  const chunks = []
+  let size = 0
+  for (;;) {
+    const { done, value } = await reader.read()
+    if (done) break
+    size += value.length
+    if (size > maxBytes) {
+      await reader.cancel()
+      throw new Error('response too large')
+    }
+    chunks.push(value)
+  }
+  return Buffer.concat(chunks).toString('utf8')
+}
+
+export function createFetcher(options = {}) {
+  const {
+    agent = 'SoleFinderBot/0.1',
+    delayMs = 2000,
+    timeoutMs = 20000,
+    maxBytes = 5 * 1024 * 1024,
+    allowLocal = false,
+    respectRobots = true,
+    fetchImpl = fetch,
+    sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms)),
+    now = () => Date.now()
+  } = options
+
+  const robotsByOrigin = new Map()
+  const lastHit = new Map()
+
+  function check(url) {
+    if (!['https:', 'http:'].includes(url.protocol)) throw new BlockedError('only http and https are allowed')
+    if (!allowLocal && url.protocol !== 'https:') throw new BlockedError('https is required')
+    if (!allowLocal && privateHost.test(url.hostname)) throw new BlockedError('private hosts are not allowed')
+  }
+
+  async function raw(url) {
+    const res = await fetchImpl(url, {
+      redirect: 'manual',
+      headers: { 'User-Agent': agent, Accept: 'text/html,application/xhtml+xml,text/plain,*/*;q=0.5' },
+      signal: AbortSignal.timeout(timeoutMs)
+    })
+    return res
+  }
+
+  async function wait(host, extra = 0) {
+    const gap = Math.max(delayMs, extra * 1000)
+    const last = lastHit.get(host)
+    if (last !== undefined) {
+      const remaining = last + gap - now()
+      if (remaining > 0) await sleep(remaining)
+    }
+    lastHit.set(host, now())
+  }
+
+  async function robotsFor(url) {
+    const key = url.origin
+    if (robotsByOrigin.has(key)) return robotsByOrigin.get(key)
+    await wait(url.host)
+    let robots
+    try {
+      const res = await raw(new URL('/robots.txt', url.origin))
+      if (res.status >= 200 && res.status < 300) {
+        robots = parseRobots(await readCapped(res, 512 * 1024), agent)
+      } else if (res.status >= 400 && res.status < 500) {
+        robots = { rules: [], delay: 0 }
+      } else {
+        robots = { rules: [{ allow: false, path: '/' }], delay: 0 }
+      }
+    } catch {
+      robots = { rules: [{ allow: false, path: '/' }], delay: 0 }
+    }
+    robotsByOrigin.set(key, robots)
+    return robots
+  }
+
+  async function get(input) {
+    const url = new URL(input)
+    check(url)
+
+    const robots = respectRobots ? await robotsFor(url) : { rules: [], delay: 0 }
+    if (!isAllowed(robots, url.pathname + url.search)) throw new BlockedError('disallowed by robots.txt')
+
+    await wait(url.host, robots.delay)
+    let res = await raw(url)
+
+    for (let hops = 0; res.status >= 300 && res.status < 400 && hops < 3; hops++) {
+      const location = res.headers.get('location')
+      if (!location) break
+      const next = new URL(location, url)
+      if (next.origin !== url.origin) throw new BlockedError('redirect to another host')
+      check(next)
+      if (!isAllowed(robots, next.pathname + next.search)) throw new BlockedError('disallowed by robots.txt')
+      await wait(next.host, robots.delay)
+      res = await raw(next)
+    }
+
+    if (res.status < 200 || res.status >= 300) throw new Error(`request failed with ${res.status}`)
+    return readCapped(res, maxBytes)
+  }
+
+  return { get }
+}

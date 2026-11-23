@@ -1,0 +1,27 @@
+{
+  "sources": [
+    {
+      "id": "example-feed",
+      "enabled": false,
+      "retailer": "stride-market",
+      "type": "csv",
+      "source": { "file": "../feeds/example.csv" },
+      "columns": {
+        "title": "product_name",
+        "size": "size",
+        "price": "price",
+        "condition": "condition",
+        "url": "product_url",
+        "updated": "last_updated"
+      },
+      "defaults": { "condition": "new" }
+    },
+    {
+      "id": "example-pages",
+      "enabled": false,
+      "retailer": "stride-market",
+      "type": "jsonld",
+      "urls": ["https://shop.example.com/products/nike-air-max-90"]
+    }
+  ]
+}
