@@ -84,14 +84,12 @@ function sizeList(sizes) {
 
 function dealText(deal) {
   const names = { great: 'Great price', good: 'Good price', fair: 'Fair price', high: 'High price' }
-  const size = Math.abs(deal.pct)
   if (deal.label === 'fair') return names.fair
-  return `${names[deal.label]} · ${size}% ${deal.pct < 0 ? 'below' : 'above'} market`
+  return `${names[deal.label]}, ${Math.abs(deal.pct)}% ${deal.pct < 0 ? 'below' : 'above'} market`
 }
 
 function offerRow(offer, isBest) {
-  const cond = el('span', { class: `tag ${offer.condition}`, text: offer.condition })
-  const kind = el('div', {}, cond, offer.grade ? el('span', { class: 'sizes', text: offer.grade }) : null)
+  const kind = el('div', { class: 'cond', text: offer.grade ? `Used, ${offer.grade}` : offer.condition === 'new' ? 'New' : 'Used' })
 
   const deal = offer.deal
     ? el('span', { class: `deal ${offer.deal.label}`, text: dealText(offer.deal) })
@@ -101,7 +99,7 @@ function offerRow(offer, isBest) {
   const ship = el('td', { class: 'num', text: offer.shipping ? dollars(offer.shipping) : 'Free' })
   const total = el('td', { class: 'num' }, el('strong', { text: dollars(offer.total) }))
   const link = el('a', {
-    class: 'go',
+    class: isBest ? 'go primary' : 'go',
     href: safeHref(offer.url),
     target: '_blank',
     rel: 'noopener noreferrer'
@@ -115,15 +113,15 @@ function offerRow(offer, isBest) {
 function card(result) {
   const { model } = result
   const best = el('div', { class: 'best' },
-    el('div', { class: 'label', text: 'Best total' }),
-    el('div', { class: 'amount' }, dollars(result.bestTotal),
-      result.discount ? el('span', { class: 'badge', text: `${result.discount}% off retail` }) : null)
+    el('div', { class: 'label', text: 'Lowest total' }),
+    el('div', { class: 'amount', text: dollars(result.bestTotal) }),
+    result.discount ? el('div', { class: 'off', text: `${result.discount}% under retail` }) : null
   )
 
   const head = el('div', { class: 'card-head' },
     el('div', {},
       el('h3', { text: `${model.brand} ${model.name}` }),
-      el('div', { class: 'meta', text: `${model.category} · retail ${dollars(model.retail)} · ${result.offerCount} ${result.offerCount === 1 ? 'offer' : 'offers'}` })
+      el('div', { class: 'meta', text: `${model.category[0].toUpperCase()}${model.category.slice(1)} · retail ${dollars(model.retail)} · ${result.offerCount} ${result.offerCount === 1 ? 'offer' : 'offers'}` })
     ),
     best
   )
@@ -215,6 +213,11 @@ async function start() {
   $('minPrice').addEventListener('input', () => schedule(400))
   $('maxPrice').addEventListener('input', () => schedule(400))
   $('sort').addEventListener('change', () => schedule(0))
+
+  $('toggle').addEventListener('click', () => {
+    const open = $('filters').classList.toggle('open')
+    $('toggle').setAttribute('aria-expanded', String(open))
+  })
 
   $('clear').addEventListener('click', () => {
     $('filters').querySelectorAll('input[type="checkbox"]').forEach((i) => (i.checked = false))

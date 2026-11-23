@@ -10,7 +10,7 @@ const value = (name) => {
   return i >= 0 ? args[i + 1] : undefined
 }
 
-const sourcesPath = args.find((a, i) => !a.startsWith('--') && !args[i - 1]?.startsWith('--'))
+const sourcesPath = args.find((a, i) => !a.startsWith('--') && args[i - 1] !== '--every')
 if (!sourcesPath) {
   console.error('usage: node scripts/worker.js <sources.json> [--write] [--force] [--every <minutes>]')
   process.exit(1)
