@@ -2,6 +2,7 @@
   "name": "solefinder",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "description": "Compare shoe prices across retailers, new and used",
   "type": "module",
   "engines": {

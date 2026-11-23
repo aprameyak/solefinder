@@ -63,3 +63,7 @@ What it does for safety:
 
 - `GET /api/facets` lists the brands, models, sizes, categories and retailers you can filter on.
 - `GET /api/search` takes `q`, `size`, `model`, `brand`, `category`, `retailer`, `condition` (any, new, used), `minPrice`, `maxPrice` (dollars) and `sort` (price, discount, name). `size`, `model`, `brand`, `category` and `retailer` accept comma separated values or repeats, for example `size=10,10.5&brand=nike,hoka`.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
