@@ -1,30 +1,32 @@
 :root {
-  --bg: #f4f3ef;
-  --panel: #fcfcfa;
-  --ink: #181816;
-  --muted: #67665f;
-  --line: #deddd6;
-  --row: #f0efe9;
-  --great: #12704a;
-  --good: #3b7a3b;
-  --fair: #67665f;
-  --high: #a8471d;
-  --focus: #2457c5;
+  --bg: #f2f4f7;
+  --panel: #ffffff;
+  --ink: #14181f;
+  --muted: #5d6673;
+  --line: #dce0e6;
+  --row: #f6f8fa;
+  --accent: #1d4ed8;
+  --accent-ink: #ffffff;
+  --great: #0f7b4f;
+  --good: #3f7d20;
+  --fair: #5d6673;
+  --high: #b3441a;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #141412;
-    --panel: #1b1b18;
-    --ink: #eeede6;
-    --muted: #9c9b92;
-    --line: #2e2e2a;
-    --row: #22221e;
+    --bg: #0f1217;
+    --panel: #171b22;
+    --ink: #e9ecf1;
+    --muted: #98a1ae;
+    --line: #2a303a;
+    --row: #1c2129;
+    --accent: #7096f6;
+    --accent-ink: #0b1020;
     --great: #5fd09a;
     --good: #9acb6b;
-    --fair: #9c9b92;
+    --fair: #98a1ae;
     --high: #f0955f;
-    --focus: #7ea2f2;
   }
 }
 
@@ -78,7 +80,7 @@ input[type="search"], input[type="number"], select {
 }
 
 input:focus-visible, select:focus-visible, button:focus-visible, a:focus-visible {
-  outline: 2px solid var(--focus);
+  outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 
@@ -96,16 +98,16 @@ input:focus-visible, select:focus-visible, button:focus-visible, a:focus-visible
   font-variant-numeric: tabular-nums;
 }
 .chips input:hover + span { border-color: var(--muted); }
-.chips input:checked + span { background: var(--ink); color: var(--bg); border-color: var(--ink); }
-.chips input:focus-visible + span { outline: 2px solid var(--focus); outline-offset: 2px; }
+.chips input:checked + span { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.chips input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 .segmented { display: flex; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; background: var(--panel); }
 .segmented label { flex: 1; position: relative; }
 .segmented label + label { border-left: 1px solid var(--line); }
 .segmented input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
 .segmented span { display: block; text-align: center; padding: 6px 0; }
-.segmented input:checked + span { background: var(--ink); color: var(--bg); }
-.segmented input:focus-visible + span { outline: 2px solid var(--focus); outline-offset: -2px; }
+.segmented input:checked + span { background: var(--accent); color: var(--accent-ink); }
+.segmented input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: -2px; }
 
 .range { display: flex; align-items: center; gap: 8px; }
 .range span { color: var(--muted); }
@@ -113,7 +115,7 @@ input:focus-visible, select:focus-visible, button:focus-visible, a:focus-visible
 .checks { display: grid; gap: 5px; }
 .checks.tall { max-height: 220px; overflow-y: auto; padding-right: 4px; }
 .checks label { display: flex; gap: 8px; align-items: center; cursor: pointer; }
-.checks input { accent-color: var(--ink); margin: 0; }
+.checks input { accent-color: var(--accent); margin: 0; }
 
 .bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; flex-wrap: wrap; }
 .bar p { margin: 0; color: var(--muted); }
@@ -134,7 +136,7 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
 th, td { text-align: left; padding: 10px 16px; border-top: 1px solid var(--line); vertical-align: top; }
 th { font-size: 12px; color: var(--muted); font-weight: 500; padding-top: 7px; padding-bottom: 7px; background: var(--row); }
 td.num, th.num { text-align: right; white-space: nowrap; }
-tr.top-offer td:first-child { box-shadow: inset 3px 0 0 var(--ink); }
+tr.top-offer td { background: var(--row); }
 
 .cond { color: var(--muted); font-size: 13px; }
 
@@ -158,8 +160,8 @@ a.go {
   font-weight: 500;
   white-space: nowrap;
 }
-a.go:hover { border-color: var(--ink); }
-a.go.primary { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+a.go:hover { border-color: var(--accent); }
+a.go.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
 
 .empty { text-align: center; color: var(--muted); padding: 48px 16px; border: 1px dashed var(--line); border-radius: 6px; }
 

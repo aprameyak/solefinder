@@ -114,3 +114,9 @@ test('facets say when the data is sample data', async () => {
   const { body } = await getJson('/api/facets')
   assert.equal(body.sample, true)
 })
+
+test('serves the favicon', async () => {
+  const res = await fetch(base + '/favicon.svg')
+  assert.equal(res.status, 200)
+  assert.match(res.headers.get('content-type'), /image\/svg\+xml/)
+})
