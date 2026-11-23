@@ -33,6 +33,32 @@ Retailers and affiliate networks provide product feeds as CSV. To import one:
 
 Items that can't be matched to a model in `data/models.json` are rejected and listed, never guessed. The plan for where this goes is in [docs/ROADMAP.md](docs/ROADMAP.md).
 
+### Worker
+
+The worker runs one or more sources from a file in `sources/`. A source is either a CSV feed or a list of product page URLs. For pages it reads the schema.org product data (JSON-LD) that retailers publish, and only size-level offers that are in stock, in USD, with a known condition.
+
+    npm run worker -- sources/yours.json
+    npm run worker -- sources/yours.json --write
+    npm run worker -- sources/yours.json --write --every 360
+
+What it does for safety:
+
+- Respects `robots.txt` and any crawl delay, waits between requests to the same host, and identifies itself with a user agent.
+- Needs https, refuses private addresses, refuses redirects to another host and caps response size.
+- Replaces only the listings of the retailer being updated, and refuses a run that would drop more than half of that retailer's listings unless you pass `--force`.
+- Writes nothing unless you pass `--write`, and each run is logged to `logs/worker.log`.
+
+## Project layout
+
+    data/      models, retailers and listings
+    docs/      PRD and roadmap
+    feeds/     example feed and config for the one-off importer
+    public/    the web UI
+    scripts/   seed, ingest and worker commands
+    sources/   worker source definitions
+    src/       catalog, search, server, ingest and worker code
+    test/      tests
+
 ## API
 
 - `GET /api/facets` lists the brands, models, sizes, categories and retailers you can filter on.

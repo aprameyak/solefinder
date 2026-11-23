@@ -18,6 +18,7 @@ Everything below serves one of those.
 Goal: replace sample data with real listings from licensed sources.
 
 Done:
+- Worker that runs feeds and schema.org product pages on a schedule, obeying robots.txt, with a guard against wiping a retailer's data.
 - Feed importer that reads a retailer product feed (CSV), normalizes titles, sizes, prices and conditions, matches items to catalog models, and merges per retailer. Dry run by default, validates before writing, never guesses on unmatched items.
 
 Needs an account or key from the owner (I can't create these):
@@ -27,7 +28,7 @@ Needs an account or key from the owner (I can't create these):
 
 Still to build:
 - XML/TSV feed support (some networks only offer XML).
-- A larger catalog. The model list is 22 shoes, which is far too small. Grow it from feed titles, with an unmatched-titles report to show what is missing.
+- A larger catalog. The model list is 148 shoes, which is still small. Grow it from feed titles, with an unmatched-titles report to show what is missing.
 - Alias table for models sold under different names.
 - Remove the sample retailers once real ones are in.
 
