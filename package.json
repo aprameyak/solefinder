@@ -1,0 +1,15 @@
+{
+  "name": "solefinder",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Compare shoe prices across retailers, new and used",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "seed": "node scripts/seed.js"
+  }
+}
