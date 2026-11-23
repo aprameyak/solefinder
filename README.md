@@ -22,6 +22,17 @@ Right now the app runs on generated sample data for fictional retailers, so the 
 
 Real retailer sources are meant to plug in by producing listings in the same shape as `data/listings.json`. Prices are integer cents and sizes are US men's.
 
+### Importing a real feed
+
+Retailers and affiliate networks provide product feeds as CSV. To import one:
+
+1. Add the retailer to `data/retailers.json` if it isn't there.
+2. Copy `feeds/example.json`, point it at the feed file or an https url, and map the column names.
+3. Check it first with `npm run ingest -- feeds/yours.json`. This is a dry run and prints how many rows were used and why others were rejected.
+4. Save it with `npm run ingest -- feeds/yours.json --write`. Only that retailer's listings are replaced.
+
+Items that can't be matched to a model in `data/models.json` are rejected and listed, never guessed. The plan for where this goes is in [docs/ROADMAP.md](docs/ROADMAP.md).
+
 ## API
 
 - `GET /api/facets` lists the brands, models, sizes, categories and retailers you can filter on.

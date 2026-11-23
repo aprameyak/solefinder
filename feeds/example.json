@@ -1,0 +1,13 @@
+{
+  "retailer": "stride-market",
+  "source": { "file": "example.csv" },
+  "columns": {
+    "title": "product_name",
+    "size": "size",
+    "price": "price",
+    "condition": "condition",
+    "url": "product_url",
+    "updated": "last_updated"
+  },
+  "defaults": { "condition": "new" }
+}
