@@ -23,6 +23,128 @@ Node 22 or newer. There are no dependencies, so there is nothing to install.
 
 Only use data the retailer has licensed or published for this purpose: affiliate or partner feeds, official APIs, or schema.org product data on pages their `robots.txt` allows. The worker enforces `robots.txt` and rate limits, so don't work around them.
 
+
+## Adding Retailer Feeds
+
+SoleFinder can import retailer product data from CSV feeds using a
+JSON configuration file. Start with `feeds/example.json` and
+`feeds/example.csv` when creating a new feed.
+
+Before importing a feed, make sure its retailer ID exists in
+`data/retailers.json`. The `retailer` value in the feed configuration
+must match an existing retailer ID.
+
+### Feed configuration
+
+Create a JSON configuration file such as `feeds/yours.json`:
+
+```json
+{
+  "retailer": "stride-market",
+  "source": {
+    "file": "yours.csv"
+  },
+  "columns": {
+    "title": "product_name",
+    "size": "size",
+    "price": "price",
+    "condition": "condition",
+    "url": "product_url",
+    "updated": "last_updated"
+  },
+  "defaults": {
+    "condition": "new"
+  }
+}
+```
+
+The `source.file` path is relative to the directory containing the
+configuration file. A remote feed can use `source.url`, but it must
+use HTTPS. The optional `delimiter` setting defaults to a comma.
+
+The `columns` object maps SoleFinder's expected fields to the actual
+header names in the CSV:
+
+| Field | Description |
+| --- | --- |
+| `title` | Product title used to match a catalog model |
+| `size` | US men's shoe size |
+| `price` | Product price |
+| `condition` | Product condition; can be omitted when a default is set |
+| `url` | HTTP or HTTPS product page URL |
+| `updated` | Optional update date, preferably `YYYY-MM-DD` |
+
+The CSV must have a header row. Its column names must match the values
+in the configuration's `columns` object. See `feeds/example.csv`
+for a complete example.
+
+### Normalization
+
+The importer normalizes feed values before creating listings:
+
+- **Prices:** Prices are stored as integer cents. Values such as
+  `$119.99`, `119.9`, `1,299.00`, and `85 USD` are accepted.
+  Empty, zero, negative, or invalid prices are rejected.
+- **Sizes:** Sizes use US men's sizing from 1 through 20, in whole
+  or half-size increments. Values such as `10`, `10.5`, `US 10`,
+  and `M 9` are supported. EU sizes and unsupported formats are rejected.
+- **Conditions:** New products are normalized to `new`. Used products
+  receive a grade of `good`, `like new`, or `worn`, based on the
+  feed's condition text. Use `defaults.condition` when the CSV does
+  not provide a condition column or a row has an empty condition.
+- **Product URLs:** Listing URLs must use HTTP or HTTPS.
+- **Update dates:** Valid dates are stored as `YYYY-MM-DD`. Missing
+  or invalid dates fall back to the current date.
+
+Product titles are matched against `data/models.json`. A title that
+does not match a known model, or matches ambiguously, is rejected
+rather than guessed. Add a missing model to the catalog before
+importing its feed.
+
+### Import pipeline
+
+The feed importer follows this path:
+
+1. `scripts/ingest.js` reads the feed configuration and checks that
+   its retailer exists in `data/retailers.json`.
+2. It reads the configured CSV file or HTTPS feed.
+3. `src/ingest/csv.js` parses the CSV header and rows.
+4. `src/ingest/pipeline.js` maps rows into offers and uses
+   `src/ingest/normalize.js` to normalize prices, sizes and conditions.
+5. Product titles are matched against the model catalog. Valid offers
+   are grouped into listings, keeping the lowest price for each size.
+6. Existing listings for that retailer are replaced while listings
+   for other retailers are preserved.
+7. The merged catalog is validated before it can be saved.
+
+Invalid rows are reported with rejection reasons such as `bad price`,
+`bad size`, `unknown condition`, `bad url`, or `no model match`.
+
+### Run a dry run first
+
+Always run the importer without `--write` first:
+
+```sh
+npm run ingest -- feeds/yours.json
+```
+
+The dry run reports the number of rows read, listings built, and rows
+rejected, including rejection reasons. Review the report and fix any
+unexpected rejected rows before saving.
+
+A dry run does not modify `data/listings.json`. If no usable listings
+are produced, the importer exits without changing the data.
+
+Only after reviewing the dry-run results, run:
+
+```sh
+npm run ingest -- feeds/yours.json --write
+```
+
+The `--write` option saves the merged listings to `data/listings.json`.
+It replaces listings for the selected retailer and preserves listings
+from other retailers. Review the resulting Git diff before committing.
+
 ## Adding a model
 
 Add it to `data/models.json` with a unique id, brand, name, category and retail price in cents. Feed titles are matched to models by name, so check that your new name doesn't collide with an existing one. `test/normalize.test.js` has the matching cases.
