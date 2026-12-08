@@ -37,7 +37,32 @@ function offersOf(node, title, url, updated, inherited) {
   const found = []
   for (const offer of asArray(node.offers)) {
     if (typeof offer !== 'object' || !offer) continue
-    if (typeOf(offer).includes('AggregateOffer')) continue
+    if (typeOf(offer).includes('AggregateOffer')) {
+      // Prefer the individual offers nested inside the aggregate.
+      const nested = asArray(offer.offers)
+      if (nested.length) {
+        for (const sub of nested) {
+          if (typeof sub !== 'object' || !sub) continue
+          if (sub.priceCurrency && String(sub.priceCurrency).toUpperCase() !== 'USD') continue
+          if (sub.availability && tail(sub.availability) !== 'InStock') continue
+          const price = parsePrice(sub.price ?? sub.priceSpecification?.price)
+          const size = sizeOf(node) ?? sizeOf(sub) ?? inherited.size
+          const cond = conditionOf(sub.itemCondition) || conditionOf(offer.itemCondition) || conditionOf(node.itemCondition) || inherited.cond
+          if (price === null || size === null || !cond) continue
+          found.push({ title, size, price, ...cond, url: sub.url || offer.url || node.url || url, updated })
+        }
+        continue
+      }
+      // No nested offers: fall back to the aggregate's own price points.
+      if (offer.priceCurrency && String(offer.priceCurrency).toUpperCase() !== 'USD') continue
+      if (offer.availability && tail(offer.availability) !== 'InStock') continue
+      const price = parsePrice(offer.lowPrice ?? offer.price ?? offer.highPrice)
+      const size = sizeOf(node) ?? inherited.size
+      const cond = conditionOf(offer.itemCondition) || conditionOf(node.itemCondition) || inherited.cond
+      if (price === null || size === null || !cond) continue
+      found.push({ title, size, price, ...cond, url: offer.url || node.url || url, updated })
+      continue
+    }
     if (offer.priceCurrency && String(offer.priceCurrency).toUpperCase() !== 'USD') continue
     if (offer.availability && tail(offer.availability) !== 'InStock') continue
     const price = parsePrice(offer.price ?? offer.priceSpecification?.price)

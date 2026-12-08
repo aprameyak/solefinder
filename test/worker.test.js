@@ -102,6 +102,51 @@ test('offers without a size or condition are skipped, never guessed', () => {
   assert.equal(extractOffers(page(noSize, noCond, aggregate), 'https://shop.test/x', '2026-11-23').length, 0)
 })
 
+test('aggregate offers with nested offers expand into individual listings', () => {
+  const block = product({
+    size: '10',
+    offers: {
+      '@type': 'AggregateOffer',
+      lowPrice: '89.00',
+      highPrice: '110.00',
+      priceCurrency: 'USD',
+      availability: 'https://schema.org/InStock',
+      itemCondition: 'https://schema.org/NewCondition',
+      offerCount: 4,
+      offers: [
+        { '@type': 'Offer', price: '89.00', priceCurrency: 'USD', availability: 'https://schema.org/InStock', itemCondition: 'https://schema.org/NewCondition', url: 'https://shop.test/samba-9' },
+        { '@type': 'Offer', price: '110.00', priceCurrency: 'USD', availability: 'https://schema.org/InStock', itemCondition: 'https://schema.org/NewCondition' }
+      ]
+    }
+  })
+  const offers = extractOffers(page(block), 'https://shop.test/samba', '2026-11-23')
+  assert.equal(offers.length, 2)
+  assert.deepEqual(offers.map((o) => [o.price, o.url]), [
+    [8900, 'https://shop.test/samba-9'],
+    [11000, 'https://shop.test/samba']
+  ])
+})
+
+test('aggregate offers without nested offers use their own price points', () => {
+  const block = product({
+    size: '11',
+    offers: {
+      '@type': 'AggregateOffer',
+      lowPrice: '65.00',
+      highPrice: '75.00',
+      priceCurrency: 'USD',
+      availability: 'https://schema.org/InStock',
+      itemCondition: 'https://schema.org/NewCondition'
+    }
+  })
+  const offers = extractOffers(page(block), 'https://shop.test/puma', '2026-11-23')
+  assert.equal(offers.length, 1)
+  assert.equal(offers[0].price, 6500)
+  assert.equal(offers[0].size, 11)
+  assert.equal(offers[0].condition, 'new')
+  assert.equal(offers[0].url, 'https://shop.test/puma')
+})
+
 let server
 let origin
 const hits = []
