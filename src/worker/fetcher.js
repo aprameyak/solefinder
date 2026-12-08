@@ -101,7 +101,13 @@ export function createFetcher(options = {}) {
     try {
       const res = await raw(new URL('/robots.txt', url.origin))
       if (res.status >= 200 && res.status < 300) {
-        robots = parseRobots(await readCapped(res, 512 * 1024), agent)
+        const contentType = (res.headers.get('content-type') || '').toLowerCase()
+        if (contentType.includes('text/html')) {
+          // An HTML body at /robots.txt is an error page, not directives.
+          robots = { rules: [{ allow: false, path: '/' }], delay: 0 }
+        } else {
+          robots = parseRobots(await readCapped(res, 512 * 1024), agent)
+        }
       } else if (res.status >= 400 && res.status < 500) {
         robots = { rules: [], delay: 0 }
       } else {
