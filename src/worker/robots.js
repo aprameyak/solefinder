@@ -1,4 +1,17 @@
+const HTML_RE = /<(!doctype|html|head|body|meta|title)[\s>]|<\/[a-z][\w-]*>/i
+
 export function parseRobots(text, agent) {
+  // Empty, missing, or clearly-not-robots payloads must never throw.
+  if (typeof text !== 'string' || text.trim() === '') {
+    return { rules: [], delay: 0 }
+  }
+  // HTML error pages are served with 200 by many CDNs; parsing their markup as
+  // robots directives would accidentally allow everything. Treat them as a
+  // restrictive policy instead.
+  if (HTML_RE.test(text)) {
+    return { rules: [{ allow: false, path: '/' }], delay: 0 }
+  }
+
   const token = agent.toLowerCase()
   const groups = []
   let current = null

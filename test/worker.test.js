@@ -39,6 +39,25 @@ test('empty disallow allows everything', () => {
   assert.equal(isAllowed(robots, '/anything'), true)
 })
 
+test('robots parsing tolerates empty, missing, and HTML payloads', () => {
+  const empty = parseRobots('', 'Bot')
+  assert.equal(empty.rules.length, 0)
+  assert.equal(isAllowed(empty, '/anything'), true)
+
+  const missing = parseRobots(undefined, 'Bot')
+  assert.equal(missing.rules.length, 0)
+  assert.equal(isAllowed(missing, '/anything'), true)
+
+  const htmlError = parseRobots(
+    '<!DOCTYPE html><html><head><title>404 Not Found</title></head><body><h1>Not Found</h1></body></html>',
+    'Bot'
+  )
+  assert.equal(isAllowed(htmlError, '/anything'), false)
+
+  const htmlNoDoctype = parseRobots('<html><head><meta charset="utf-8"></head><body>maintenance</body></html>', 'Bot')
+  assert.equal(isAllowed(htmlNoDoctype, '/anything'), false)
+})
+
 const product = (extra = {}) => ({
   '@context': 'https://schema.org',
   '@type': 'Product',
@@ -87,6 +106,8 @@ let server
 let origin
 const hits = []
 let robotsStatus = 200
+let robotsBody = null
+let robotsContentType = null
 
 const goodPage = page({
   '@context': 'https://schema.org',
@@ -102,8 +123,8 @@ before(async () => {
   server = createServer((req, res) => {
     hits.push(req.url)
     if (req.url === '/robots.txt') {
-      res.writeHead(robotsStatus)
-      return res.end('User-agent: *\nDisallow: /secret\n')
+      res.writeHead(robotsStatus, robotsContentType ? { 'Content-Type': robotsContentType } : undefined)
+      return res.end(robotsBody ?? 'User-agent: *\nDisallow: /secret\n')
     }
     if (req.url === '/secret') return res.end('nope')
     if (req.url === '/redirect') {
@@ -155,6 +176,17 @@ test('fetcher treats a failing robots.txt as a no', async () => {
     await assert.rejects(fast().get(`${origin}/shoe-1`), /robots/)
   } finally {
     robotsStatus = 200
+  }
+})
+
+test('fetcher treats an HTML error page served as robots.txt as a no', async () => {
+  robotsBody = '<!DOCTYPE html><html><head><title>Blocked</title></head><body>request blocked</body></html>'
+  robotsContentType = 'text/html; charset=utf-8'
+  try {
+    await assert.rejects(fast().get(`${origin}/shoe-1`), /robots/)
+  } finally {
+    robotsBody = null
+    robotsContentType = null
   }
 })
 
