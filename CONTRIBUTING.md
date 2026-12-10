@@ -21,6 +21,18 @@ Node 22 or newer. There are no dependencies, so there is nothing to install.
 2. Add a source for it in a file under `sources/` (see `sources/example.json`).
 3. Try it with `npm run worker -- sources/yours.json` and read the report. It is a dry run until you add `--write`.
 
+Each retailer entry in `data/retailers.json` has these fields:
+
+| Field | Description |
+| --- | --- |
+| `id` | Unique identifier. Feed configs reference it as the `retailer` value in `feeds/*.json`. |
+| `name` | Display name. |
+| `url` | Retailer homepage, used in the UI and reports. |
+| `conditions` | Array of accepted conditions, e.g. `["new"]`, `["used"]`, or both. |
+| `shipping` | Flat shipping price in integer cents. |
+| `freeOver` | Free-shipping threshold in integer cents; `0` means never free. |
+| `sample` | `true` for sample/demo retailers. |
+
 Only use data the retailer has licensed or published for this purpose: affiliate or partner feeds, official APIs, or schema.org product data on pages their `robots.txt` allows. The worker enforces `robots.txt` and rate limits, so don't work around them.
 
 
