@@ -91,3 +91,14 @@ test('catalog ids and names are unique', () => {
   assert.equal(new Set(models.map((m) => `${m.brand} ${m.name}`)).size, models.length)
   assert.ok(models.length >= 140)
 })
+
+test('prices tolerate whitespace and lowercase currency labels', () => {
+  assert.equal(parsePrice('  $119.99  '), 11999)
+  assert.equal(parsePrice('85 usd'), 8500)
+  assert.equal(parsePrice('usd 85'), 8500)
+})
+
+test('prices reject a non-USD currency label', () => {
+  assert.equal(parsePrice('EUR 45.00'), null)
+  assert.equal(parsePrice('USD 45.00 EUR'), null)
+})
