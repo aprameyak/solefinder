@@ -331,3 +331,18 @@ test('a hostname that does not resolve is blocked', async () => {
   const f = createFetcher({ delayMs: 0, lookup: async () => { throw new Error('ENOTFOUND') } })
   await assert.rejects(f.get('https://nope.example.com/x'), /did not resolve/)
 })
+
+test('json-ld offer inherits currency from the product when the offer omits it', () => {
+  const usd = product({
+    size: '10',
+    priceCurrency: 'USD',
+    offers: { price: '119.99', availability: 'https://schema.org/InStock', itemCondition: 'https://schema.org/NewCondition', url: 'https://shop.test/am90-10' }
+  })
+  const eur = product({
+    size: '10',
+    priceCurrency: 'EUR',
+    offers: { price: '119.99', availability: 'https://schema.org/InStock', itemCondition: 'https://schema.org/NewCondition', url: 'https://shop.test/am90-10' }
+  })
+  assert.equal(extractOffers(page(usd), 'https://shop.test/am90', '2026-11-23').length, 1)
+  assert.equal(extractOffers(page(eur), 'https://shop.test/am90', '2026-11-23').length, 0)
+})

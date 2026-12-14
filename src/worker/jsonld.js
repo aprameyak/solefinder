@@ -33,8 +33,14 @@ function sizeOf(node) {
   return parseSize(raw)
 }
 
+function currencyOf(offer, fallback) {
+  const raw = offer.priceCurrency || offer.priceSpecification?.priceCurrency || fallback || ''
+  return String(raw).toUpperCase()
+}
+
 function offersOf(node, title, url, updated, inherited) {
   const found = []
+  const parentCurrency = node.priceCurrency || inherited.currency || ''
   for (const offer of asArray(node.offers)) {
     if (typeof offer !== 'object' || !offer) continue
     if (typeOf(offer).includes('AggregateOffer')) {
@@ -43,7 +49,8 @@ function offersOf(node, title, url, updated, inherited) {
       if (nested.length) {
         for (const sub of nested) {
           if (typeof sub !== 'object' || !sub) continue
-          if (sub.priceCurrency && String(sub.priceCurrency).toUpperCase() !== 'USD') continue
+          const subCurrency = currencyOf(sub, offer.priceCurrency || parentCurrency)
+          if (subCurrency && subCurrency !== 'USD') continue
           if (sub.availability && tail(sub.availability) !== 'InStock') continue
           const price = parsePrice(sub.price ?? sub.priceSpecification?.price)
           const size = sizeOf(node) ?? sizeOf(sub) ?? inherited.size
@@ -54,7 +61,8 @@ function offersOf(node, title, url, updated, inherited) {
         continue
       }
       // No nested offers: fall back to the aggregate's own price points.
-      if (offer.priceCurrency && String(offer.priceCurrency).toUpperCase() !== 'USD') continue
+      const aggCurrency = currencyOf(offer, parentCurrency)
+      if (aggCurrency && aggCurrency !== 'USD') continue
       if (offer.availability && tail(offer.availability) !== 'InStock') continue
       const price = parsePrice(offer.lowPrice ?? offer.price ?? offer.highPrice)
       const size = sizeOf(node) ?? inherited.size
@@ -63,7 +71,8 @@ function offersOf(node, title, url, updated, inherited) {
       found.push({ title, size, price, ...cond, url: offer.url || node.url || url, updated })
       continue
     }
-    if (offer.priceCurrency && String(offer.priceCurrency).toUpperCase() !== 'USD') continue
+    const offerCurrency = currencyOf(offer, parentCurrency)
+    if (offerCurrency && offerCurrency !== 'USD') continue
     if (offer.availability && tail(offer.availability) !== 'InStock') continue
     const price = parsePrice(offer.price ?? offer.priceSpecification?.price)
     const size = sizeOf(node) ?? sizeOf(offer) ?? inherited.size
@@ -91,7 +100,8 @@ export function extractOffers(html, pageUrl, today) {
 
       const inherited = {
         size: sizeOf(node),
-        cond: conditionOf(node.itemCondition)
+        cond: conditionOf(node.itemCondition),
+        currency: node.priceCurrency || ''
       }
       offers.push(...offersOf(node, title, pageUrl, today, inherited))
       for (const variant of asArray(node.hasVariant)) {
