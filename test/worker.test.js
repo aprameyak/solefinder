@@ -351,3 +351,13 @@ test('robots parsing treats a blank robots.txt as allowing pages', () => {
   const robots = parseRobots('   \n\n', 'Bot')
   assert.equal(isAllowed(robots, '/shoes'), true)
 })
+
+test('aggregate offer without nested offers keeps the low price', () => {
+  const block = product({
+    size: '10',
+    offers: { '@type': 'AggregateOffer', lowPrice: '90.00', highPrice: '140.00', priceCurrency: 'USD', availability: 'https://schema.org/InStock', itemCondition: 'https://schema.org/NewCondition', url: 'https://shop.test/range' }
+  })
+  const offers = extractOffers(page(block), 'https://shop.test/range', '2026-11-23')
+  assert.equal(offers.length, 1)
+  assert.equal(offers[0].price, 9000)
+})
