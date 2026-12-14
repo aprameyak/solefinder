@@ -346,3 +346,8 @@ test('json-ld offer inherits currency from the product when the offer omits it',
   assert.equal(extractOffers(page(usd), 'https://shop.test/am90', '2026-11-23').length, 1)
   assert.equal(extractOffers(page(eur), 'https://shop.test/am90', '2026-11-23').length, 0)
 })
+
+test('robots parsing treats a blank robots.txt as allowing pages', () => {
+  const robots = parseRobots('   \n\n', 'Bot')
+  assert.equal(isAllowed(robots, '/shoes'), true)
+})
