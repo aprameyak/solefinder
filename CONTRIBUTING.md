@@ -17,7 +17,7 @@ Node 22 or newer. There are no dependencies, so there is nothing to install.
 
 ## Adding a retailer
 
-1. Add it to `data/retailers.json`.
+1. Add it to `data/retailers.json`. A CSV feed starts from `feeds/example.json` and `feeds/example.csv`.
 2. Add a source for it in a file under `sources/` (see `sources/example.json`).
 3. Try it with `npm run worker -- sources/yours.json` and read the report. It is a dry run until you add `--write`.
 
