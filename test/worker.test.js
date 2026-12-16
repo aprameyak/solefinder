@@ -95,6 +95,45 @@ test('json-ld in a graph, with bad json and non usd offers ignored', () => {
   assert.equal(offers[0].price, 12000)
 })
 
+test('json-ld finds products through nested graph and list containers', () => {
+  const nested = {
+    '@graph': [{
+      '@type': 'CollectionPage',
+      mainEntity: {
+        '@graph': [{
+          '@type': 'ItemList',
+          'https://schema.org/itemListElement': [
+            { '@type': 'ListItem', item: product({
+              size: '10',
+              offers: { price: 108, priceCurrency: 'USD', itemCondition: 'NewCondition' },
+              url: 'https://shop.test/nested'
+            }) },
+            { '@type': 'ListItem', item: product({
+              size: '11',
+              offers: { price: 90, priceCurrency: 'EUR', itemCondition: 'NewCondition' }
+            }) }
+          ]
+        }]
+      }
+    }],
+    '@included': [{
+      '@type': 'ProductGroup',
+      name: 'Nike Air Max 90 Triple White',
+      itemCondition: 'UsedCondition',
+      hasVariant: [product({
+        size: '9',
+        offers: { price: 85, priceCurrency: 'USD' }
+      })]
+    }]
+  }
+
+  const offers = extractOffers(page(nested), 'https://shop.test/collection', '2026-11-23')
+  assert.deepEqual(offers.map(({ size, price, condition, url }) => [size, price, condition, url]), [
+    [10, 10800, 'new', 'https://shop.test/nested'],
+    [9, 8500, 'used', 'https://shop.test/collection']
+  ])
+})
+
 test('offers without a size or condition are skipped, never guessed', () => {
   const noSize = product({ offers: { price: 120, priceCurrency: 'USD', itemCondition: 'NewCondition' } })
   const noCond = product({ size: '10', offers: { price: 120, priceCurrency: 'USD' } })

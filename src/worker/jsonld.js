@@ -8,14 +8,25 @@ function typeOf(node) {
   return asArray(node?.['@type']).map((t) => String(t).replace(/^.*[/#]/, ''))
 }
 
-function flatten(node, out = []) {
-  if (Array.isArray(node)) {
-    for (const item of node) flatten(item, out)
-  } else if (node && typeof node === 'object') {
-    out.push(node)
-    if (node['@graph']) flatten(node['@graph'], out)
+const nodeContainers = new Set(['@graph', '@included', 'mainEntity', 'itemListElement', 'item'])
+
+function* flatten(root) {
+  const pending = [root]
+  while (pending.length) {
+    const node = pending.pop()
+    if (Array.isArray(node)) {
+      for (let i = node.length - 1; i >= 0; i--) pending.push(node[i])
+    } else if (node && typeof node === 'object') {
+      yield node
+      // Variants and offers are handled by extractOffers with their product context.
+      const entries = Object.entries(node)
+      for (let i = entries.length - 1; i >= 0; i--) {
+        const [key, child] = entries[i]
+        const property = key.replace(/^https?:\/\/schema\.org[/#]/, '')
+        if (nodeContainers.has(property)) pending.push(child)
+      }
+    }
   }
-  return out
 }
 
 const tail = (value) => String(value ?? '').replace(/^.*[/#]/, '')
