@@ -2,10 +2,38 @@
 
 ## Setup
 
-Node 22 or newer. There are no dependencies, so there is nothing to install.
+Install Node.js 22 or newer (including npm). SoleFinder has no external package
+dependencies, so a fresh checkout needs no `npm install`.
 
-    npm test
-    npm start
+From the repository root, check your Node version, run the full test suite, and
+start the local server:
+
+```sh
+node --version
+npm test
+npm start
+```
+
+Open http://127.0.0.1:3000 to try the UI using the bundled, fictional retailer
+data. To check that the server started, open http://127.0.0.1:3000/api/health;
+it returns `{"ok":true}`. Stop the server with Ctrl+C. The test suite uses
+Node's built-in test runner and needs no live retailer accounts.
+
+### Try the sample feed
+
+From the same repository root, run the included local CSV through the importer:
+
+```sh
+npm run ingest -- feeds/example.json
+```
+
+The bundled example reads 3 rows, builds 2 listings and rejects 0 rows. The
+command is a dry run: it does not contact a retailer or change
+`data/listings.json`. For details about configuring other feeds, see
+[Adding Retailer Feeds](#adding-retailer-feeds) below.
+
+The [project layout](README.md#project-layout) shows where to find server code,
+the web UI, sample data, scripts and tests.
 
 ## Making changes
 
