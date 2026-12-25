@@ -194,6 +194,7 @@ async function start() {
   let facets
   try {
     const res = await fetch('/api/facets')
+    if (!res.ok) throw new Error(res.status)
     facets = await res.json()
   } catch {
     $('summary').textContent = 'Could not load filters'
